@@ -2,896 +2,896 @@
  "v": 1,
  "maestra": "rAwJ8uQx",
  "iter": 600000,
- "desde": "2026-12-10",
- "hasta": "2026-12-16",
- "generado": "2026-12-10T17:39:59.315Z",
+ "desde": "2026-12-17",
+ "hasta": "2026-12-23",
+ "generado": "2026-12-18T00:21:20.619Z",
  "dias": {
-  "2026-12-10": {
-   "salt": "9JULmN6giVRt8z9stwAM7w==",
-   "iv": "2YSPxQx3UtqMNDF+",
-   "ct": "ZiyG5SrPbNQepNU9pK3xqwG9kAw4VIJtLLmRdeIWpA9a74DdPV69izRQp79t1s19",
+  "2026-12-17": {
+   "salt": "PxKu3UXUAiWvlogwGqbc/A==",
+   "iv": "PK8Xsfohr8+DqMbF",
+   "ct": "BgI3ZuNaMzrs4xx9vFLyYZ3P43WwjKYca98oFtpomMeaAc7wG4y6P3+z3WpFuw70",
    "atras": {
-    "2026-12-09": {
-     "iv": "nFYPtdozVZ7QvpJ6",
-     "ct": "W9+pJgmZJsLRq+eMf1V+YEP+LdKmVzxnq43u+lQ9PAvX/wiDFyNYtkinrigUQfSo"
+    "2026-12-16": {
+     "iv": "0PmVXK+Q7DvGbITd",
+     "ct": "hLOGaYnJ+GK8/Nqio4+0IR2hHq5d11QUifqZDEyK6Ez0TgH1UyeAhhiqNB2Yc6/t"
     },
-    "2026-12-08": {
-     "iv": "JQaK6M0e94TgMt/F",
-     "ct": "hJefPry2Ga54OCEoaLZbEy5/cp8RvEuxCwf/CJMR6GUyAlnOllIyKNZhC196x31G"
-    },
-    "2026-12-07": {
-     "iv": "4kRuGX0fty2DMSiN",
-     "ct": "seRQvedZ+Aan6OVsWVzgFkA9eLLcOW2cOBrRAzLN68AhstBylAu3xeqxrivSHS7I"
-    },
-    "2026-12-06": {
-     "iv": "vgQrMQsnyC4cGvJy",
-     "ct": "iwrnNytoVwjJcqdbkExX/fpkuGS9utGHyzMyh1TagOTmi8vZArGdFIfzM4IxVIiZ"
-    },
-    "2026-12-05": {
-     "iv": "GFBsg3j9OOU01Ohf",
-     "ct": "q9hNxVxbfzhpjCpJvTFIQ+rkI/vRFoYfC0G6a7UftgiEIb1SIQ/qOCEK/nX5A1Ay"
-    },
-    "2026-12-04": {
-     "iv": "zQ6g41qDGN0C3iar",
-     "ct": "Pkbnc40gu0i2AjGyex++Yhk+muBULPH/tjEEkzUJPi1W2wCKLNBqufEZcU4EXi5X"
-    },
-    "2026-12-03": {
-     "iv": "qGkdRF748sArDVTf",
-     "ct": "IYnWi8SUNP2By3txkfL2pOZKktiRirgwNczvrnB2hdW45xi2cQ37jGbfgOTveI45"
-    },
-    "2026-12-02": {
-     "iv": "y1UDSXIE5AKFK3yw",
-     "ct": "U7rF8QPs/scw4MS6lqHFM8yxc8JK4wDsf8V789BHZrljgpatNEHJfjLyk44EYC8u"
-    },
-    "2026-12-01": {
-     "iv": "N6kX+Nj/PIk9EEux",
-     "ct": "h4tDIGAPHadoR3htqnbEvGDFjB2MiVSKMsySvbyV3/HzAOTK1YU+ARaG8+q/kReF"
-    },
-    "2026-11-30": {
-     "iv": "V5aNaTz3Vgrcg0vU",
-     "ct": "2N/mb3a+FUv+cxhplFQoFPQhMJdrlLkOAAjCiuaiA8DRCkprt5M/kkDkfbks44H7"
-    },
-    "2026-11-29": {
-     "iv": "q64ffIcOftMr+1QK",
-     "ct": "dY7xcQi/UJWy2iF1u/9XaihRu8Wo2Hz6y1Xhn6Xf4SD4C0a6bLTpJ7zaGG/bjV3c"
-    },
-    "2026-11-28": {
-     "iv": "ktm4UVjEoNgQyUMu",
-     "ct": "cBiPYim/fBRABvpAQwiyRIgUUz+7dGM/xRwBrh2TlIV1g48l4rZ8piGYQcHsryZV"
-    },
-    "2026-11-27": {
-     "iv": "nz+V0ZY9TyJ27KP9",
-     "ct": "aC6U3z2M08WxsKgwJq6o8Q5DRpMITQphx9UAlERy7dHJzRAHeWFE/oNISEFvek0X"
-    },
-    "2026-11-26": {
-     "iv": "IwlBcNxoKNmSOcjM",
-     "ct": "Lb7Y9aWASui1heaG5R/CqgxGUII87Pu7RY3AwIIt+4sHKkW35x2IMCCljAa6/nL8"
-    },
-    "2026-11-25": {
-     "iv": "NW/RdFwzf+aNxTu9",
-     "ct": "fo90nb8VjX5nXl3PN98kZudZRlY1BkDNX2madwWtYQSaoAK5mTuHZlxayUSXyOmq"
-    },
-    "2026-11-24": {
-     "iv": "HaQLO30EkxHkpRQy",
-     "ct": "b+pQRrnhYwQmV6+UqV+JeWqIDerIDZ9/t5+YPSL2jjTw9cvyaf9yL938somFZbUD"
-    },
-    "2026-11-23": {
-     "iv": "w6rJqRm+JQDDboVh",
-     "ct": "iFG34ewfh+org6oG0UCUS20dsriL+O8n+LCEpnsy280q+jvCfLRNda/okAohVEsV"
-    },
-    "2026-11-22": {
-     "iv": "643ve8xabhlR8Ood",
-     "ct": "ODIcl6auBhWua0w+nD7TDCCQN3qp5Kf+JLwhuPgceY5Qr5cw87whtvAPR9cfTTpG"
-    },
-    "2026-11-21": {
-     "iv": "QHjQGjVjW9n+JnVG",
-     "ct": "x35zfiMHJTGDHUlkDwq85HWGeGGIGEY5xQEHoaNTtIw4lPS+3rSwA+vZl6Q9ocf6"
-    },
-    "2026-11-20": {
-     "iv": "eNJ3NOWIDGhwlVBr",
-     "ct": "sgep0SN16Lr5pSq566zeZ6sXqap1p/uo0Db8YOydxaud4oCYCUeWDHqC3iR3I5Ol"
-    },
-    "2026-11-19": {
-     "iv": "VmXOg1A5yopa3bxQ",
-     "ct": "0AZOZOAX9hb+Aqp4KQM/zjHWhMrrMC4C7aX61oEli3Dw97rgKUKpUk3FcaP3UdRP"
-    },
-    "2026-11-18": {
-     "iv": "YBD/3Io7fV6h/OFv",
-     "ct": "Tff5zSSErNtTrpkRN0dVTzUA8yZmRs5LFogf8D26s5XGIN4tEls+eBbF/NhnlpTF"
-    },
-    "2026-11-17": {
-     "iv": "Bw/uRM+07r49Oy//",
-     "ct": "3WTBw8cyalK+H4jOVfsyjlAJjwRBvXbeuSyNQ2Ix3SkyNMpG+ocGvw0JPa4Z2Ue1"
-    },
-    "2026-11-16": {
-     "iv": "CgNi4lEi+q5RRoJE",
-     "ct": "phbqCJbPXyDwkucQa1n+EXIaVAYEPt7sRpWr2qe3VPWe7k0fW3QEfdOY1uukubkd"
-    },
-    "2026-11-15": {
-     "iv": "cZMpMzO/O67WIJbB",
-     "ct": "QF6Gt2ie5cRg9PH5hTEjw8keOnfD9VEOTuxLTN8HUzZ9Ox4rAmvw1Bhmv4wZ4ZsI"
-    },
-    "2026-11-14": {
-     "iv": "zaMqzteCNfUH07aD",
-     "ct": "IvHsA7IZhrBI+uMfSoHANGVpOAx2AIiG9ZNJDSUczdSJvo4BvvVLqoa39E5iuOas"
-    },
-    "2026-11-13": {
-     "iv": "FvzgY08ZUQfwTFPB",
-     "ct": "WBKddiEiKM2MhoW04G4br5pEO18ct4lI/zgqDuEy9IZXjkqLpBzesPTuqQ88YgHW"
-    },
-    "2026-11-12": {
-     "iv": "dofsV8dY6yh/0l34",
-     "ct": "GeewzAKeH07OGdXaiOF7RH/kx2zTgrznToYDPQR9o/pvDz/IUdZapqoISBkOARMU"
-    },
-    "2026-11-11": {
-     "iv": "Dy4pSKLmrfFPc66W",
-     "ct": "Ub5lM6O+mU0Hcp9rUljU5M+10QbG8Eb+3rZX51KFpxp1hc/yNvJzbudmdqcZtw4a"
-    },
-    "2026-11-10": {
-     "iv": "iESbZ/ywnCYv743N",
-     "ct": "VbSpEVbF7cMk6qYlrLCzPxTVrIIqj0KlDxaZtFiOSbYovhg30biloXWESLkiMBdt"
-    }
-   }
-  },
-  "2026-12-11": {
-   "salt": "apxvVAtfgdVnJ1TAUGPOgA==",
-   "iv": "ObyqpyUtRTqU/KaO",
-   "ct": "qqRqUyR1BmS7CgmfJKZrafd9POTg8d4fV5xs+Kxj0vrO9/vPeWZdguDxpnhhXeqK",
-   "atras": {
-    "2026-12-10": {
-     "iv": "EGaro4RvLeRzna0D",
-     "ct": "PCtECQ49vpDdRJvoQrVviXrhB4iAdLd9MN+tyjxXqcTVGbcUPBbhOCTFsM2s5ZAK"
-    },
-    "2026-12-09": {
-     "iv": "lUY1ssI8Frp9mdk4",
-     "ct": "PQuJhTNHTascMyBnz1m0pTqT98b5LtfjXi54D7AJfxse93QRIPFun6stDhErxyHn"
-    },
-    "2026-12-08": {
-     "iv": "xRM6LDFqxXWMBb3n",
-     "ct": "OjEbOskB4dIB7i5DASGlJRLPoir4bfJd6+F5o1zwntl3a2BB+4DOx/qdhTI09X0f"
-    },
-    "2026-12-07": {
-     "iv": "PbFNRuQAIh1nZluo",
-     "ct": "+kZnxOho9ic8YTuRGm5NKih9X9Ne6ND/9TJOKSlg8Ytl04wnodnnf31vqM56CIKQ"
-    },
-    "2026-12-06": {
-     "iv": "m/WIaUAfXrIhjrve",
-     "ct": "UIUM6C55KErHXZB7ZKmBCTaKbiDXL1wvJis9qemmw1r3O65qS5smtg0nNWk1bnkY"
-    },
-    "2026-12-05": {
-     "iv": "B49MwjAICknHToZ9",
-     "ct": "J3rODK/KsUzjIE/Qa1S0aFG0YA0qfUxP4lUw9xlrA6bpIdOTB17J3AQl/jtb3xLp"
-    },
-    "2026-12-04": {
-     "iv": "FpWCZ2qnEF+W4TzV",
-     "ct": "M2BtlTRUXYfdCxTiOCdvc87qomty/2ffnWJClZO+aMPOSOoP2bbcsTIVS7spCyiV"
-    },
-    "2026-12-03": {
-     "iv": "AZ/rEtz2v4zHwnQo",
-     "ct": "jYcmPPIc/1a2qnv6WAhr2fghp9yGbwqq5/+4vvydfGzp/u14sKoueQ/RhtMvUkgk"
-    },
-    "2026-12-02": {
-     "iv": "Qluu7tr1MSkVa7md",
-     "ct": "3OUXoLj1BDw+KFQfhbDbSgH+2/muokkE8RRoQgEVmQS/bBquBsOvP29rTJmjo6zc"
-    },
-    "2026-12-01": {
-     "iv": "3DsiIQFVSKJZN1r3",
-     "ct": "0k9G1DVw4v20Wc3N5cEsAK2ZWndvG2Rhbi+KuMcU2bO44hU7S17shReAkMs8mzqa"
-    },
-    "2026-11-30": {
-     "iv": "Y/jpJjsNemgPfBm5",
-     "ct": "W/HvnbmiJSN/96Nzo77yfdg31PEjlQgZQ5xxecwDxQ9MnubKVyji+KtuMgqhfqdV"
-    },
-    "2026-11-29": {
-     "iv": "HmNc+CYR59yHMK4y",
-     "ct": "Br2CwLPBkNuaPTnITmGVm2MqLhpuzgXAWdJlPSS8p6WSf3Airs5R1tUq2jfqKdhU"
-    },
-    "2026-11-28": {
-     "iv": "O4HcoUEPJhlIfOw1",
-     "ct": "0t+pYc/KQ8mrkEQ28EgFoNEfz4xEgbrzADtazS2zkJGJV+bO3qkDMnFtRahjWx5C"
-    },
-    "2026-11-27": {
-     "iv": "B85IcAv9EVDiLpwH",
-     "ct": "ebh3nflABXIqucTgUboFnmLRuUbeL5kFZyASqPDHzpbOs7AJ28Mevik8cfJ+iUqP"
-    },
-    "2026-11-26": {
-     "iv": "5sj040jlO7wxmGJK",
-     "ct": "xsDC9TVpWQYCXpo+BK+UGyPLyS6udGwQ+8s8/NiqqEAxztxYQlFuzhXRyAAwx4bR"
-    },
-    "2026-11-25": {
-     "iv": "zD6ylGFmLZiIVAbx",
-     "ct": "/y1XFgAPLoZxx1T7lSd0vJTK+bdMDfG6yIn2iqI1mbiIGpRmlNXUPCfn4HBbwi3c"
-    },
-    "2026-11-24": {
-     "iv": "X4/CpO7SXfa1p0Hi",
-     "ct": "XhTzP+xSSnJ6WynOuKLjtEVikL6IiLcMqWhJtOjuC/YTquG2OFEPh+DWgBmBET82"
-    },
-    "2026-11-23": {
-     "iv": "lWCfkMqDplnl94ZG",
-     "ct": "F2Nqtg+oC8mA7zRP2/cokjyIqzfw6UwzVgfSDb9L+hj9ZKnbkOr94I1HUQANyzKe"
-    },
-    "2026-11-22": {
-     "iv": "L9Ngn4C81P1wjdMv",
-     "ct": "7g7BZZD2ork/Wy9oo26cLiDmGpysxDfHkFRA4Uk7uizWFJSy1VDPHRYGFO9Vb4wN"
-    },
-    "2026-11-21": {
-     "iv": "iNbu6p0N3AyLWQmg",
-     "ct": "gWggMr+uky4PMv8cbmBsWakXnm5ks1CZhnXnLIluRku4b+zJhsG2jp4NoUM+9Vcp"
-    },
-    "2026-11-20": {
-     "iv": "Air/0lFEt9oXKVYd",
-     "ct": "I8eH7VQJ1V1vjE9HJziKstHJlno/Wdkv5gCnMeI2IX0E/ldYoIbIYHr66Ixjpsah"
-    },
-    "2026-11-19": {
-     "iv": "k3zrOICIO0vW21SC",
-     "ct": "zdDvOgWwNoEt8fGpi8SKbQg+wtEGFZxjXegRsQsyyj24vbqbH7YgL1a4DYDrUgUH"
-    },
-    "2026-11-18": {
-     "iv": "GwveOwmOXBiW32X2",
-     "ct": "xWpVOUaDUKtRAllIXoVsKryOBj3RgIt/qQTgtzlLCpOvAGGEVnEE1Vc+FWPAkEHM"
-    },
-    "2026-11-17": {
-     "iv": "1Qy5cX1lDxHJD8iW",
-     "ct": "YTD47VOuRvw0drl2kZpIUhPnNLsZZpxpHUaXQFzY7pwcwfjAUdzBzY7+nMjZLBCb"
-    },
-    "2026-11-16": {
-     "iv": "AldMHfFzR/bVdhYb",
-     "ct": "CCIVLXiTpfjYD6PhYax3wx9rpc8z/3nVummnWg9kOw7bKKOAEhIEVQ5NkclPY+lC"
-    },
-    "2026-11-15": {
-     "iv": "gF121mWiNXx6mtqu",
-     "ct": "0j+fP3sTnPsxEZ07mmp780U8qQOE5gtGnzTa2sOOygyoO6YllnsSxA+wGZERg0mW"
-    },
-    "2026-11-14": {
-     "iv": "F2DsoZr3Ze8rZha7",
-     "ct": "8J/6FPVmJbL++7U2gME8DRLqxh3zt9kWwjZWB/6BkkgTlVI01pIPAjvB48AuHRQU"
-    },
-    "2026-11-13": {
-     "iv": "hbOEhSkM8tKSs6yO",
-     "ct": "TZSfTkSbiqmeKVSIGCkAC1JNFa85FeV6I0ObOX2k9iv+7MgnMprlitPAYIod1YrW"
-    },
-    "2026-11-12": {
-     "iv": "naJQdPovCYteGd3T",
-     "ct": "jgSvapvy6TGSmbLIv0MMe/zcb30qNKeS9fs+zxrr66mifEDxsqnpK5tbk4GLAl57"
-    },
-    "2026-11-11": {
-     "iv": "/4xr2c2SCDmDZ3kF",
-     "ct": "9OLErrPtqiAoP1L69/ej0Kif8Ih0gTUec6SUwDjGe45x0h2e1ncOdNPLtRwsphGN"
-    }
-   }
-  },
-  "2026-12-12": {
-   "salt": "ZXyM4an/czzpsFtClJ3nCA==",
-   "iv": "Q+ZAUlaDn6BMFir5",
-   "ct": "JUrMwyPriouIbX8HPfHRrzC8kcNxYReHx2xaEmuI5c7vecB7Bx00Myt5Qvf/OdBE",
-   "atras": {
-    "2026-12-11": {
-     "iv": "sKKscScRIEnkCWvw",
-     "ct": "m4g2ZgBWNwPwDg5gyaw/RcQMPd3XTO1w0vmf7WOqK1IxZHPtcct1aJAQQpygqR3E"
-    },
-    "2026-12-10": {
-     "iv": "3g7fzFh9rMHOR4gK",
-     "ct": "G/tZTZEOTbugYTogE8xW1Xx0YJgeM1fLNHbRkatT5DirVy42BW35xUw/SlwL3hJI"
-    },
-    "2026-12-09": {
-     "iv": "KzzzvharLxNs31xO",
-     "ct": "3Y640P9R7Pblizg0BQf9dpVbbgJchC9LstCveLvBpfoDLna3kqcJeAYeL02zd+ly"
-    },
-    "2026-12-08": {
-     "iv": "8OUfULfY361dBcAk",
-     "ct": "jWj6lUH6cRcQTZPee1HadHhT94hfBDnqhEOQBDRDeE//eJ/wZNVx5o+BWcx4Yx+R"
-    },
-    "2026-12-07": {
-     "iv": "VSJ96zbICcwSZCsA",
-     "ct": "lGWqY7XIkUGGh0R/jlqTzdUWhjUCRi3NxOsoc2GTcf95ntpKBsjbvScL49rGATW1"
-    },
-    "2026-12-06": {
-     "iv": "NzpDeoFYtz3Wt2mQ",
-     "ct": "b5Vb7OY8z1Hvemo6pxjoFPveJzXsvRErqengC6O1iRnTw85cyTQuqqV6lLJmfLIQ"
-    },
-    "2026-12-05": {
-     "iv": "iUJ13zRmHgVMsjNQ",
-     "ct": "ztvRA11fZGla5XoDahBguC5iPFtCCU/eleHRSqpjjuH1FVp33xCGHeD0AXZ9VVng"
-    },
-    "2026-12-04": {
-     "iv": "JgPmXDYo+KWOOHHT",
-     "ct": "pWJ2dlxuhnxysjOWbKrF5Pm6YwuOUC0nOdsSaHuMrgQaoUddn00VSMzkZr009anw"
-    },
-    "2026-12-03": {
-     "iv": "BkpInYuS0JIDjC1H",
-     "ct": "7VxfiOJ99Y0zVU/D8VmaZ3p8G9ZNK2EWcDTAxuUZZmYqFxrJDabXLZ0y/qh5IkjD"
-    },
-    "2026-12-02": {
-     "iv": "TEaK16EnOHVkNmxq",
-     "ct": "6AUpxl0xjqKHGl/G1253GYKhXGpayxzPlT63eXZ2tfjl7WSqqxVwU79y0yL7DINY"
-    },
-    "2026-12-01": {
-     "iv": "yxa27qsVm9zrncqK",
-     "ct": "5+vIa+IP0erHQ+BCTIP+lTiD4HsnE0Z4ccHpey/MBdZ/6YHKphgHkYPhVIXKUHhX"
-    },
-    "2026-11-30": {
-     "iv": "TByAAv62zP0OI6I8",
-     "ct": "BdviCI9kl16MmhTmX5BlDdQqxcXVlkWhekLVruRg9p8tCF1IhKjJBNGYDZOhZoCz"
-    },
-    "2026-11-29": {
-     "iv": "yYg8yk5WmAdNtm32",
-     "ct": "w9wTFcyZ2QnLcPAZalqBi6voHeeK4DHQu9WuHUhb887MibE85189ZmDi6QEHLd+2"
-    },
-    "2026-11-28": {
-     "iv": "Xbi4+6mPK8DuIp5P",
-     "ct": "HFN4GnzXR8omBjNL0v6VJzCM6pNUFoHQ8niWsSf0oijtbr4TDYTZxH0eeCxgfX3Z"
-    },
-    "2026-11-27": {
-     "iv": "IBFsplSl7Qpp9DOU",
-     "ct": "wNyE1znsjjS5BVUvYUCIb1nqHKWje2jNdK/mXwxqFCSPD8Su/HWw5gd/WD90Sy9h"
-    },
-    "2026-11-26": {
-     "iv": "qOHOYc1fmeuZIlG9",
-     "ct": "QNY+DyUXKZzkHgkjlLwvLewgbN/3nQYMDzQ3dqAfeqYzJfQPTsbItuRwxbFPKmew"
-    },
-    "2026-11-25": {
-     "iv": "Dw5xEzwAQDTX16El",
-     "ct": "e/aw6yR/WqZ2I8VFYR2mOmqbE2t5IU3eoVd0cSjGINg1MJFOrXPUG7yDtDYEbm4R"
-    },
-    "2026-11-24": {
-     "iv": "nuWBVSigjbv5GM3L",
-     "ct": "ZXD3gbOBJO2OMEAlmEVFd4mup8Yu72MEaPbRECu+lLMf9usUVmY5HTZ1IbyRzhvE"
-    },
-    "2026-11-23": {
-     "iv": "yrZtG6ep0o952dno",
-     "ct": "6kimUYFRFS8pW0p13EnN8WWfs28rpRWEJA5s0yToS3WOxPXpd0kzf31pwxzocd8I"
-    },
-    "2026-11-22": {
-     "iv": "Gkoha5TQGmZnIfCO",
-     "ct": "34Lh9C19aLEC/+Ib0Bj2ocZSUVkWNHGgGJ9T2ho3rABJmGP1v95QDrd05ARVsJXm"
-    },
-    "2026-11-21": {
-     "iv": "8EXTGdmswTVgULpY",
-     "ct": "TMDYsZo3RPb+jSig88HNT1ByPgNeauOtloswOb7CGFw6YKCaSZTTARC7Gfwrc08X"
-    },
-    "2026-11-20": {
-     "iv": "T5De0vOYXjMcB6/D",
-     "ct": "DuIXoYEnq8ErcM6FIv30khTGUTPYFuAu9V3FpaYe19I7Rxs6oDC+y2E62MbBb8EC"
-    },
-    "2026-11-19": {
-     "iv": "ItuQnMV2rhNu6pIb",
-     "ct": "E5+65KV5BqXw2DAtApM/cRjAAHefkDpRQnnCpV76ISfBx2l/ApgM/X4PwTjZO9yj"
-    },
-    "2026-11-18": {
-     "iv": "Kl3JFXg7hwhHI6+h",
-     "ct": "8GY1Qnt/SRtwLQ1nuqJAT/A+Rpy2rw2izbfUyCjG2j3mV/Izc520icSKNqx5a/+4"
-    },
-    "2026-11-17": {
-     "iv": "GFm1WyY4Ssh967LV",
-     "ct": "Ao8IKe99qGNEekbRSpJkPH/qh6aJQ8lqGRt4y2r3ae7itL5DE/HFmESge9qMCmUI"
-    },
-    "2026-11-16": {
-     "iv": "/5n1N1vkiwcvv/B+",
-     "ct": "WT8jtoM0c4hwjrwq9DvtwLFyBm6ewl8f3QYB2F5YVMvoTVliLFGDzJD3ITv8EZYg"
-    },
-    "2026-11-15": {
-     "iv": "Ct5vNHmRif811sFF",
-     "ct": "omsQmILlJRYQbRkOhynJQbG3xpKhhpPKy8O1b8zumMVWhR2+IxA3uBpouGUcdRI7"
-    },
-    "2026-11-14": {
-     "iv": "I7D0FH6t7WsZKD89",
-     "ct": "w/6HGTZjog2vA1IZ+LaX+Ra5veD3bauSNBZiIXp+fU9cHGLBMm6iz2BCVG9SPQ4v"
-    },
-    "2026-11-13": {
-     "iv": "h8dPnrpkAhyTxedP",
-     "ct": "mdJIuMWfjihiRmHDbWQMOhCnhiD6vCslfw97CfuaZK8nsaY8oC9K9h3mILKgV+rJ"
-    },
-    "2026-11-12": {
-     "iv": "PpwY9p3lO9PkO1ov",
-     "ct": "FASrZm5GLjBcZ6yY+oRqkzuqzQ1pUg8D1/l3g/9+MgB7ujMs6xtuW8RrKfRA596a"
-    }
-   }
-  },
-  "2026-12-13": {
-   "salt": "2dXqsE5ZcEs/KFQjMaFTjQ==",
-   "iv": "Iodf9ZHbAqFwUkZQ",
-   "ct": "iSDqVyqxpiqBu32NM4cW979qrE6dUiSMMiNxhb9r7aK2w1hunJmMDttOGRv1rPZp",
-   "atras": {
-    "2026-12-12": {
-     "iv": "MTnacvm/xnSnY/so",
-     "ct": "nBBJHSvhE4fz/vq286t6V0Y/eaAYYkmnrIriQhZWPGIRZ3w1lkEEW7/2EUbesdru"
-    },
-    "2026-12-11": {
-     "iv": "B0bpMEcoABj4dzFb",
-     "ct": "Ep2c43ns74WokhmlBMCvWQqnAyfBw/e5OghuA8Uw+mwuLQRDfbXZSb2PwdO65fal"
-    },
-    "2026-12-10": {
-     "iv": "f8jwnpuDBXtjBLBJ",
-     "ct": "G5JGjIEOEclITZI1gwpB/6EMwSmMmgcZvPrN03xTT2sIfVQYJk1TDamFF/6k/W5P"
-    },
-    "2026-12-09": {
-     "iv": "GDr7fcvPqIcRkST1",
-     "ct": "TNyPGMBtjPag1ltXKKBvuOnvxUKoWN1fq9ZozGLLi/wt1/pjkwW7Ig0RFJbH2qLn"
-    },
-    "2026-12-08": {
-     "iv": "B5kNjxWEVohdIPj1",
-     "ct": "lAp9SCRBdzjrAawD5nztylhIZC9/RsFtyBeErWuqCKZS+g2p2aH4fH1GAd0Yif2l"
-    },
-    "2026-12-07": {
-     "iv": "Zih4zqsqv2PIupBW",
-     "ct": "rRyhoc+bNkcrIGuTU1DibKtE8hMfM/U1bXU+itFJpe1es59UN23+iWcocHfkVJnC"
-    },
-    "2026-12-06": {
-     "iv": "64+zAR5DVz9JawHb",
-     "ct": "Oem1l0aEpGyLJieYDEWw38ni96Nhh7zpFmNAz1i+a426APhYiCWYmpz+L6P3ggy6"
-    },
-    "2026-12-05": {
-     "iv": "l560QMsb9Xu7Ybsd",
-     "ct": "6y4LNaa6VOxYgZOWwWbcmOxkTCZGy8YKVtM3IK+eH6N567dTWBvNygtNMT/Ho01z"
-    },
-    "2026-12-04": {
-     "iv": "sI66VLR0wf3xDOZM",
-     "ct": "830EA3dTVLhMa25SrfVyMH0gMsQhR85E/cO5hCmK/+M4jcIRBKXknScPwwEUmD0R"
-    },
-    "2026-12-03": {
-     "iv": "o5irYRV9yqhnUP76",
-     "ct": "HOkmN0P3fm328GibjO1jVq8JBCp9qL/bm0VY1MV1gbaR7T3pQc8KtaQOhcizvBbl"
-    },
-    "2026-12-02": {
-     "iv": "Q86ZLWnODet2QPnm",
-     "ct": "8y4wBRsjW9tXmZVagOCmvnFNjvPym/lm3yoUfga5+qPDzyPXMM7DLR5dx38cobxn"
-    },
-    "2026-12-01": {
-     "iv": "zDacxAQ1zuOOfFoC",
-     "ct": "uZCQ5E9T/UpDP/mv7Fdut3Xm1DxPwZHUs3ov7Lr6Ou8kC9h7vViYjp78me7j2sqK"
-    },
-    "2026-11-30": {
-     "iv": "sxVTfZ6cMGhO+zJU",
-     "ct": "4xlwpaj1KcTFxexUdWRFkOpETvovge1C9y2B2Uus/TAqxzIa3OePzZXiN+cCNuHK"
-    },
-    "2026-11-29": {
-     "iv": "qZ9U7M8cIvR5xEQ7",
-     "ct": "Ce8Fl2Ef5ZdrEHRmSxhpMgXDOK2kAHdw6LjTAqCV3b/t5D2S7omkUOJ4DnDXDP0i"
-    },
-    "2026-11-28": {
-     "iv": "GYpkKHpEykv3I2an",
-     "ct": "P2pjxS57YFYNd+04t8icXn2UXpvz1aM4fWbS/LfdPJQqckX6lnavwvUewBo0cJYh"
-    },
-    "2026-11-27": {
-     "iv": "bd3uIVSsJk1Nv/3v",
-     "ct": "BVgtx8o9hahlAYKlC3o+kbETfUuTVhylC/23V261mGoL691PbgoATrDDWMkpgNrT"
-    },
-    "2026-11-26": {
-     "iv": "xUHbaE0EtB9Yi/M/",
-     "ct": "vweM9C5gsSGPJ6kU3e63YRsnb6ArgeXvMX31BTk0BqqZSCXcRCe+frD5QyQEX6Pk"
-    },
-    "2026-11-25": {
-     "iv": "74bVHsUfCRwr218Z",
-     "ct": "CW1awiwav2Ojc8aG5wgNxcKZojtoP3kUiLB1Dy95lgsRM9SLVylgFzh3Z/Km1gSy"
-    },
-    "2026-11-24": {
-     "iv": "tKcB0ZrxpxqmdJbk",
-     "ct": "otswgTWWhngXQhSDXPN0jIxSj3CvgPm9ZQfPwbWmSkqG6yvvpTNp+DL5yRCSjgYh"
-    },
-    "2026-11-23": {
-     "iv": "hOk4DH0EFlNPBqkN",
-     "ct": "gZFrbZ8R4DRiaxs/OHyP7QG+N151yeTWq/7cFf7rnG3BV3yDMqEOptnhwQCJewD2"
-    },
-    "2026-11-22": {
-     "iv": "15B42lFfFN4JBFwe",
-     "ct": "PlG7ANBVjl3UKqe/OhUbWBC/PM9C1N8sfDqY2DATSbnfXuDa6EaiMmnq0fIhTk4Z"
-    },
-    "2026-11-21": {
-     "iv": "+yfL0GaBbVFVfAHk",
-     "ct": "xkCpyJJUu7A+8IXjHMuS2x8WrD4Zna8otQ+yHM7BZmn1ZiIjYacV1n6W3iaRCUmm"
-    },
-    "2026-11-20": {
-     "iv": "fNomDQD7QuuBP8Oo",
-     "ct": "HYVbRh26+Kj0UO9i6vieha5OTiePtwebUzALgAjxHZXxnEs/2Ol32iQvyUqRRrmz"
-    },
-    "2026-11-19": {
-     "iv": "XYxXBUIfq3CLTVEd",
-     "ct": "z6GKMt7r+NTDuqXUkCaj9zYp6pMnigUjfJoqDAcMiXQxSKloxwivZxkOJEOoHJfa"
-    },
-    "2026-11-18": {
-     "iv": "XFaLZWNBrs9xb/fw",
-     "ct": "/5HE1BJkA2sXO8zKS3fWFm9CTKcHEOpAUFskJ284eJ3m2DyVGQp4tHh+QQqzTITh"
-    },
-    "2026-11-17": {
-     "iv": "NhqwtqsK0xC62Gom",
-     "ct": "JlB9WI8b+/BTKqGKo+XksKHKw/hoNeCgJ+B34wRBmzWLFwgJeIoXpHwpug8Lugzl"
-    },
-    "2026-11-16": {
-     "iv": "WbA5RL+F4r6oqJ0g",
-     "ct": "edna6Jz3SMxElA6HJMdWJxIH8V22eL5p9Yx1quSDLdb03rYi88+PLY+AM0s5mx9I"
-    },
-    "2026-11-15": {
-     "iv": "iyAu5U0/DhPK9Byv",
-     "ct": "st+8FAvioN9O3svD3HBZwUYbHqe0ZFuSlK9F5Y3RJnGXnJLhqPJ7VbwuE2ZhA5YD"
-    },
-    "2026-11-14": {
-     "iv": "5lAtNyhbnCNJPLq/",
-     "ct": "snkD+XcVcFRuJ41w1U624Ge0HMwxU12sGGAAZaJ8+p2VE3PIKP36qCeiuJo76YjB"
-    },
-    "2026-11-13": {
-     "iv": "OjhTT8ScFEhdFc/O",
-     "ct": "1QMXamjp87UFLWtfzLXyyOnnVfrNzHQYYR02dbPLC0UpSexuWMaMJPHTEPdBFrp7"
-    }
-   }
-  },
-  "2026-12-14": {
-   "salt": "+FdK09UK5HZIUSqdY+onFw==",
-   "iv": "c6vyjLReHOu9/jr7",
-   "ct": "4mo1TJSZXKXTrH4Uves85oMMf0pIYC3fXwSK2RninEulpiTL+IUy7LP5KGUI+FZp",
-   "atras": {
-    "2026-12-13": {
-     "iv": "Ww/Fwvcat3xWWoXF",
-     "ct": "HQ6wHZm8cjwtqk6jOyoWgmGGQzvRzqAF4UIBeRu8B2b5KZwYrh7V8aywl0UuKxNo"
-    },
-    "2026-12-12": {
-     "iv": "GlQjUXkPiFuuLl5g",
-     "ct": "DORWeCm2L7XrDDORvdQz+RYCE3tIV0Tuze2bMKD1RvTAs6lmBnxAaVhQ/bLzDfw/"
-    },
-    "2026-12-11": {
-     "iv": "al0JgKks2oSqUIiX",
-     "ct": "KmrKHRCRcf0ZLh0jT/rWSwfzWRLs05qfyDQNrfk5fZkcPM9318QCGgBip+bQ6ll4"
-    },
-    "2026-12-10": {
-     "iv": "VQ8ep5bgZyk4DeVI",
-     "ct": "ZLVAseutwwCihNcXoDKYkJKcl8X0q/xh8o06t+bjf9euKTGtbIDLwA0K1/qnBm+V"
-    },
-    "2026-12-09": {
-     "iv": "jW309iZmp7uQjNfA",
-     "ct": "bZouGTNk0gCMR0kzt0Gad1GTG6qaOeuM/26TRLrYfDS5TaL/WB8er3NR89tAMxgF"
-    },
-    "2026-12-08": {
-     "iv": "I+8MaYsi1tAPenq6",
-     "ct": "+F02db3+HF6aNch/2XUe5Kd/a4aAsmDHdaXVccuqRXs4J+bhwPIUy8Kbb5/hacXj"
-    },
-    "2026-12-07": {
-     "iv": "6GYNFe1/wQvRUt4V",
-     "ct": "w40Cw3QjaSfqcvXOMOA8D4oCK7gWmhmdm6hAvoSQ3kmyksWsOyQmMf56pvRm+lEb"
-    },
-    "2026-12-06": {
-     "iv": "V3iG8n+b0d19gvn8",
-     "ct": "zEe/8JOAb66ZGrhd+j6JnYeDw3E0HVKHrkcIbHt5n8v9MJHHK2aR00bJC1Plocab"
-    },
-    "2026-12-05": {
-     "iv": "UbCQ8oIjf1hG8DW9",
-     "ct": "/J2nLii8a9scA7gzOpFseuOr8ISe9nCpiRorREAhjyMXQq1SHWXFDjhsaCaauSox"
-    },
-    "2026-12-04": {
-     "iv": "F5X2H67fpk715tk+",
-     "ct": "xFj4VqZw5rXiuQ2mQK7ZX38f/g/nW0qb11RvtqQgCM5h5Z1GQ5909RxqOn/oG7nj"
-    },
-    "2026-12-03": {
-     "iv": "hRQ5G1V0+2+NAnKP",
-     "ct": "PxcANuV/QS+LmL0CpFH4XUiDd1BBVmu7Vt7Lc13kAp5e/AiDAnmRscjPGjzSxjNX"
-    },
-    "2026-12-02": {
-     "iv": "6tSr/gvC2b9LCQA4",
-     "ct": "NyUlA1Ux3ctyD/ksciks3gpCvtPLEjAnrWIX4SUDCZq0ruuK5iMRKz6+0SOhfKA2"
-    },
-    "2026-12-01": {
-     "iv": "+y+6pl8aerHXQFSt",
-     "ct": "LB+A1ilXLCwfNkfPv7WDKtx1wTHp0OSWSx4e3mlsxkW4KR/AT/E4wDK3MG+IFGyl"
-    },
-    "2026-11-30": {
-     "iv": "7nu2OFWjYTx1fi+q",
-     "ct": "HTt1foevIz9aEpGLjIZYOyvp5aT4uR49uj9o7BtF5SMg6IMLkbEqEBsnrct+kswk"
-    },
-    "2026-11-29": {
-     "iv": "o25Q7lOjhsEoF2TJ",
-     "ct": "J6K7R7q0kC0lgbYVqyWXzn+P1usnIR+VIHa21xEf9+Qc5Ha94YQlpxMKCQau9CoM"
-    },
-    "2026-11-28": {
-     "iv": "VT/96sZ4Qzb9twhs",
-     "ct": "kwihWlDPSNto4BeFdZpD4j19KlD9HosSNLfxZNXUAHVuIWM8NRLYxscKF8ST+NEu"
-    },
-    "2026-11-27": {
-     "iv": "VkpsDkgZErIerZmK",
-     "ct": "4KBbSzrYOrzhFBTPlbyTtKOIE0LZpS+F8xel40r51lf4/A8uLiUorma0Z06EbUbS"
-    },
-    "2026-11-26": {
-     "iv": "O2LvHb+ZkfXm81W6",
-     "ct": "DaJbL8vkNL8xLh1PenakHk/dc19wON8sj5leZ7qi0e4WYxKuuQ2/QIhLLsFx329S"
-    },
-    "2026-11-25": {
-     "iv": "XXKGxAeA2aJvkMvc",
-     "ct": "RyF7I9PLB8L6ksBKXwwYQ8CCVSEaldMjkrSgzD1WeK2clMNQj8/WTfKP7R3Ikrhn"
-    },
-    "2026-11-24": {
-     "iv": "N+8E4ITAlPIjg4vj",
-     "ct": "Hhpu/5GgGSH8JAttjmcpcub36RjSII6aLDg6a7DqR9njSv25OkHmkSgIjZKJ3hNV"
-    },
-    "2026-11-23": {
-     "iv": "1xhUUDmpkz1s5cI4",
-     "ct": "3rAAf+CDXMztM8C/ge+jtoc7UoGiOvtoLeElMccFQEGU9odR9tQFNXDsAt33D81a"
-    },
-    "2026-11-22": {
-     "iv": "cV6sL9M9+VTLPNTK",
-     "ct": "U1YM38B1qlcaWSpA6JBOMkwHjzHF0GZ2Q2Tqj7JZB6u55J5xigYZnm4DKhrdFjjD"
-    },
-    "2026-11-21": {
-     "iv": "r9+7d5qYXHFNUbb3",
-     "ct": "pO1PzurDnVxuKuxvUC4IYbOsMb18VDvO2s7bZ+gEjAbxXfh8NHWzSrV2Vei8Bt67"
-    },
-    "2026-11-20": {
-     "iv": "S0Zy7nfXlypOamsl",
-     "ct": "aGvlqTW9tcxU98YSI2bhU0hpQZVfuujEDpggjZ592pY1NTQh6utuZVrjUPeSdvHG"
-    },
-    "2026-11-19": {
-     "iv": "ucDNchtqSsauqUCQ",
-     "ct": "13/ELFW43+bZJyjvZ2TZZuyPTT5Eixfm0NL3aU3IhIKMiDNfGgcuKmMuHZ+nrlYk"
-    },
-    "2026-11-18": {
-     "iv": "z9EzOiMP4rN3sV+j",
-     "ct": "18wH7BQB1o7xTtd2Ozw418C7CKoZLloEw0pzbzLIg+Rv3l30cczCQTtUmW80YjaN"
-    },
-    "2026-11-17": {
-     "iv": "0mw2iL4vPLuYQfKR",
-     "ct": "CL3IyigZjofd7hyFx5h0UvsEQuMHP5Hjp5LVZc8Ns7Y+d+ZO1W7EiThJG3OvdV2k"
-    },
-    "2026-11-16": {
-     "iv": "P2s7SETspyFwwS1w",
-     "ct": "zRXbjaMKdbI38GN+BS4YAVQ09wk9ujoPfYRMj/AO7anR/QA3eqvBuK5mfAuKFSF1"
-    },
-    "2026-11-15": {
-     "iv": "7z7ef27PTuSn2Ans",
-     "ct": "je46WPJfP0IicoSsElnDl+Wc63FF0Eg707gvCXK9QPyDGSX/5YyY/LNbeUMPNJ4E"
-    },
-    "2026-11-14": {
-     "iv": "geM3rxImoZYe5kMA",
-     "ct": "tE5FmG+5amKjr9EJITy3SFCRd7wfUKoWedEXW4KwCDlCIiz/ZXw3/V6sSK73Ct/5"
-    }
-   }
-  },
-  "2026-12-15": {
-   "salt": "89iZ71fRQ8MzyAC/9e3Jeg==",
-   "iv": "c0fEiXWZNxhcYluN",
-   "ct": "69wRpwbniu1wFXeaHv4OBRCEmcQA5MpYukc4Uh91T9lAFonMTMi8hbLTF5GvBsTr",
-   "atras": {
-    "2026-12-14": {
-     "iv": "1RPsydT56pXfUm1g",
-     "ct": "3iRvFeCQCCUicLzIskl201Dlz0gcSRB2c02/9mBA+ZUg7tRHmhY4l+LIWs4YYuDX"
-    },
-    "2026-12-13": {
-     "iv": "MSQ7kcaBhCXcMX0c",
-     "ct": "mLjYU7nnozPOfv8z7qb7/asHYxKl3PTIQQg9b9O9ICYmO8svZq6Jr2a8KvUIbXqq"
-    },
-    "2026-12-12": {
-     "iv": "PJnT7zGws6Zqftyl",
-     "ct": "Tka/0VNvp+2IOeOcYaxavudJVl9ia9dEGgXPcQzLaZuonfDuuY5cbed0/ljE74yt"
-    },
-    "2026-12-11": {
-     "iv": "2JQHcvM74Bq3TiZN",
-     "ct": "VZ1cUeTIuge+ySVQd7Az/o11RApFHyErOm5s3d8UCGr0jGEls2PXbJMnRg34Osia"
-    },
-    "2026-12-10": {
-     "iv": "wYwLDoT60fmBokbd",
-     "ct": "JfN92zUsoPWDB5w+Nald1Wpvtp3rXAE4rllBBG4L9F/kyZO7YxzUzS4hi2C1bZw7"
-    },
-    "2026-12-09": {
-     "iv": "5gsu97qPNOoIKY00",
-     "ct": "YxrDyzQqhIz+Cwp54luQphwb60hyoJMSHYY2pSN9qX1AbqAivxF2KRZjSr6HVUQo"
-    },
-    "2026-12-08": {
-     "iv": "Q8ktQXq5sUDIKgnm",
-     "ct": "qWL8nKof5mjTWkn6oOSGUIZallwarV5AYtoSRYu/KlDSSu91+/aH4YEfyzd0k5eh"
-    },
-    "2026-12-07": {
-     "iv": "kyrVy0KITuaK9H0r",
-     "ct": "6+UunUI4JOpZZYvXh/e43EAdsixTeGluDQQeL3dOy4gsM0aH0dtmRPWe1jn2Fb4e"
-    },
-    "2026-12-06": {
-     "iv": "oKmGeOfrCFuO20p/",
-     "ct": "sErNGimvh/30uj4jViY+YNVTSMdY8jKrlpcK2GhHvfWwz2fbdyIgh13KAQa9n/Hb"
-    },
-    "2026-12-05": {
-     "iv": "DeW0ty1V89lG+4Y4",
-     "ct": "AGfHo3H776+fBeLq/LQt9mE4J6aG54/HKNu0SaEORXNvGCI2LRE+OdA7VbEX0z+U"
-    },
-    "2026-12-04": {
-     "iv": "1DVkRU5WoZS/T0lb",
-     "ct": "ad2OtzI/LAMOkq9mbGmpOBk7q8e9EU140aa+2kXF7fbtBDhFrWkSlo0ozE8/AEyC"
-    },
-    "2026-12-03": {
-     "iv": "6iCr2942tDlgZRKz",
-     "ct": "/ycv1PcgFKpHXuBFbj5RIaJd/5x8LdMUIcWx59gOAyksG/5NmfLpANsyfWVJ3gQI"
-    },
-    "2026-12-02": {
-     "iv": "1SOEi7HJrV3W/SCO",
-     "ct": "F0uGfyEsa1A8I5mqM/DLnPmjKDRakwcJlgQjJyLCCeVyoIyJsnEm+8R6Heor1Zgv"
-    },
-    "2026-12-01": {
-     "iv": "eA9AuV4qA72HedyO",
-     "ct": "l+BMYsLtdVK40LjXcdKMzsCrkB/LWzzOmM3/MRi+eMYBqBoJKQhqMD+kfkOrp6X8"
-    },
-    "2026-11-30": {
-     "iv": "zrRdIdj0rBT2iJDw",
-     "ct": "QaqKxHwuKnJzOjOAmLgfFS3bvZP/OkmTNFFtnyWH5Y/B/KuqtpAscmPh4cBQOnHZ"
-    },
-    "2026-11-29": {
-     "iv": "G7D4kwEK786p630g",
-     "ct": "e2wTapwBF1cSKOf+SLTr+eHoTLa1grjYUSyUoyqxldO1StungjpQZ5eV499SlwxQ"
-    },
-    "2026-11-28": {
-     "iv": "PMFqsthzJLpmUD9K",
-     "ct": "M6e8xYN5BZqVRcUQX4fyjDPsisiRMI9dAPv36ywCGyTlxi98Qf16KWxx29A5Bvco"
-    },
-    "2026-11-27": {
-     "iv": "Hcq2Qt9nEeGTWdw2",
-     "ct": "MsQy9pWW+j/RUVvH8ut4U4cNHKeZL7Rlf7lvb2L3iIwrbag3NeQsMJ9HV/fBwfew"
-    },
-    "2026-11-26": {
-     "iv": "tvsTyY3z8KK9as65",
-     "ct": "clbgJOg5Webl/b0Z8Kh8/Ukhbfxek66BybH5EclC3zDwSTApL4T5aQ83iJGq7SkN"
-    },
-    "2026-11-25": {
-     "iv": "5Blv0DL6S27y4plu",
-     "ct": "BRF8jjlR0ikzRWIh81OGtFV+R2aNuZ/3BqhzXe7DAN6cP8qQjPVHBkQUmW8sR0i4"
-    },
-    "2026-11-24": {
-     "iv": "LJTpmTwDDuvE2nkv",
-     "ct": "09+MINAQbYUo1vGNGqbMjSxyUEK60jZD8hvswPGKA0UVSLgIouShjwZi0YBUIlfy"
-    },
-    "2026-11-23": {
-     "iv": "haydjyF6tu9+Qd1p",
-     "ct": "N9LdHUaLJusFnoB0E3ySaYYx4UFjoN+/PPcKjFgZo3M66gwuPyWg7W8b5BIM+iDE"
-    },
-    "2026-11-22": {
-     "iv": "P66/7yusu4wc1+z0",
-     "ct": "zGKK6voiNWN6RGzsobtWIiUs0skXNMiqAoT9Nf5SIQDvpxQjwmhRizKYMNafyjzW"
-    },
-    "2026-11-21": {
-     "iv": "wL3B60q+a4O5kZkH",
-     "ct": "ROA7xuOdgf+aDiS08WzMKX0UTn5UETmIycTao7e9+rfUIiiKmPDt/lDEgOYaJenW"
-    },
-    "2026-11-20": {
-     "iv": "XMbyMDZ88jN3tbPW",
-     "ct": "5NA9NSM9X6nqtUy5wkUv2FIBFKV+a9u0hHtQ0ivRmdJnbGyFSt3ReYebqQkS44Jw"
-    },
-    "2026-11-19": {
-     "iv": "jOARqL44LNGhUB2e",
-     "ct": "6TWEPVV9NGIzEANpAKs50Bhgs99Dbmm+mJZHcLDzYt+dsjyYjb+U2BZic4Aqo9Ub"
-    },
-    "2026-11-18": {
-     "iv": "Dqqan2wC4VUBTMzu",
-     "ct": "nk8lVjm0l0brSNle6FiBV+hTvnjLuTcBqCiN6l70ku+3opXVVOZilf6QPw113fDD"
-    },
-    "2026-11-17": {
-     "iv": "oZccBE6N6a/ETrrI",
-     "ct": "llEPLqr9WAAugoxD32gyw5X/gpZaCCgqmQudSeMdhUayuEejC/A6Ozm6zG5xKULH"
-    },
-    "2026-11-16": {
-     "iv": "vfzKWG5+Z8tqba/x",
-     "ct": "K/E1Yk53isaVHNSZM5g3yrqQUFDKXQLb80vMDEa91/Bq5eEW+PFr+vREX0DjYKc5"
-    },
-    "2026-11-15": {
-     "iv": "sHbayxmQhNJaaL/+",
-     "ct": "lT0A3ePZbFGZMbRb/aOM503vd5zXg3V0RXnK9sVxP+dR2Ytxs3A33DXVlb63D274"
-    }
-   }
-  },
-  "2026-12-16": {
-   "salt": "TdvZ4U2wZJXjrnMtU9XD8g==",
-   "iv": "6uhgkV8baZJoUoP1",
-   "ct": "rxBrwdUZAPFm3wgNya5Cc8OvxolndYJElQnzkJMXOYvx6dcXhK+7EPtT1zkqfSWS",
-   "atras": {
     "2026-12-15": {
-     "iv": "bhhGo9tSlPoqJz6g",
-     "ct": "c606O52zqq2CrO/OFHkX61SMY3Xtk+GqJw10aClwSbrO6MGqkQosU1NfN5dr7iBa"
+     "iv": "XSI2PnpEWBghXtzZ",
+     "ct": "7U5xyCCt7p4/zv3s9I0hzhVy61afwhd7iyOLPY3QbKJIIJozZ+Moy1fvvEPOYAYR"
     },
     "2026-12-14": {
-     "iv": "pWS6DylQdy0RY65b",
-     "ct": "k5bfzcMy3Sjk2s9guukEKukQ+ZY9Q3XnvGKyHpvoIMExTEwkYNNuxWB+7TET90Qq"
+     "iv": "JfzdKt354Aap7ZWy",
+     "ct": "7mW2c1/bFfjk8vAwJ3z3sggzW5ZYSXTec+TZjxicCNrhdSS5QH2u4JzPer7WHlBR"
     },
     "2026-12-13": {
-     "iv": "oWxj9bQ7jxvTkoR4",
-     "ct": "B61JYv9D5ZSJi/x7mSGBuGPFntWzDipRLVPUQVa5VI3QzJ8TJ4H9ieRPmH1M/sVb"
+     "iv": "bO7QhNuSkDkRc4oY",
+     "ct": "6Vma1qgSFAoBk4w4gcETYMG86YFX69NO0/DluYj4t01XayznKn9RkMPtBIUhiRWp"
     },
     "2026-12-12": {
-     "iv": "zj0+vnQS6mQ2mbpX",
-     "ct": "g9XznwVyPEqkxh2N4tbQdE/+ORa4sgW/QpgjwenXjG1+dLFiRzCz8LahCYV2pwlZ"
+     "iv": "j09ZS8smNDNZYUuw",
+     "ct": "hCnERoaZ9nzxlmKrRogTChztE+XAQPcAKgYRai9a4m0CqVl5fWVDZ1wBEdF62Idi"
     },
     "2026-12-11": {
-     "iv": "oB8E9Siwynq+h5DI",
-     "ct": "By2yXij4NmhIqPb4JsCsPgFHLOHZC12EOgQpqiIqB2NC0J7e/xgQljwitNe2SGOZ"
+     "iv": "CPzylADvk6Lvc8Uf",
+     "ct": "WpwLgLNNFGbTbaf5RfJPVQmf4g5Su7rjLcKCcSPupK0dR/OT0TCXbU84djMOGzIm"
     },
     "2026-12-10": {
-     "iv": "q+r17avBFk91ZQlH",
-     "ct": "gJI7vKs0GlC3t+JnYf2Ve8yKDZQHTlY61PQL/WQ+09mHVpAcsGKwg0m5hDu8aqFK"
+     "iv": "ldR34u+BSaS9X50j",
+     "ct": "frGACRbMU7hbc+GzSAjaEVXywll1KvgoaH49vY5oTxClXGxsx631sBeX0hJaEN8J"
     },
     "2026-12-09": {
-     "iv": "L1L7SF2WgGnDrOEf",
-     "ct": "ECdtNlygmTZH2GVhE/lFBH/PCEMEEOTXNIUK9rtPhVDC9LqYhzImqAAgfx/miDbh"
+     "iv": "I4KZojgsSduIbsZp",
+     "ct": "3LOE5arjQA0sA0SySAWgkOAMOOnLFdQif4uRAyReR2L3rSHuFe19PEmhODsr/6QQ"
     },
     "2026-12-08": {
-     "iv": "VNlr9YxjeUmia1Bp",
-     "ct": "i5quKV5wiZWkiknJeadPs5oL7s+l5xuZ9bzpWOZK+/dNe2ZU/CtM4ywTkz6GjKjF"
+     "iv": "bfxmL2NmnHAzqQ6/",
+     "ct": "qDljsXOYym0It2sZyhPWE5wwqZnp1/OtFyRBsh0Eb77zwAPAPqzi3xjawiMQam9J"
     },
     "2026-12-07": {
-     "iv": "6FzUfT9tUV3uVAob",
-     "ct": "s0ew1UQezQlMseAR06M+8Eeo8DYwPgrUxsOF3bcvpXgCJiW/g05o0vUDJOSSEf8q"
+     "iv": "Vd3lwUHaqxmMcc67",
+     "ct": "oPROcEm87MH9sk+ylPkS+M3wW7sJm/jCM5r1z9TqKqDynNg8z6m2K8Tm9g+MW0pj"
     },
     "2026-12-06": {
-     "iv": "L+XUtuWLl7/dnNuu",
-     "ct": "US2p79WO7xj4KEk42Ern8fptZNIHIZQ/N2w43imqwIjbMThMhFBB/9DmWzu2KyAB"
+     "iv": "nm9KA2GmQbXGcIAe",
+     "ct": "cdwQnzsG+mDqs4lIqfVIVy0f5PjlSvEjpriX6XrPdiIxpk0Ie3N6/EFs8WSWqkOS"
     },
     "2026-12-05": {
-     "iv": "+eC0298LWr1DHkND",
-     "ct": "V+wLnlcmk6YP7SzgjdomxWLRMrFX2/s/afas3OSunew+eQ9Q1ix+5jbeE/hR6JMv"
+     "iv": "OMGSm9UafuqFbamZ",
+     "ct": "WaQ8sylNgkXlE3w3u1CsJITpEWDLkjGh5HGhnvXyPS8TlucvPxRqV26VAPmyuYRd"
     },
     "2026-12-04": {
-     "iv": "lamzy3HTniEFK1hW",
-     "ct": "cNVfmcDZ9Kg8tEIoy2d7HMyoNCCK7/uVDddFZG+fJGG+qtBtg6WVntnh4odY7szZ"
+     "iv": "dX2+VXq73H42AAIp",
+     "ct": "c0fmxfU0+mSNuX4cwD7/EYncnVzrZTatGxML1bEDDNjFVZGIj0+iCzf+W3O3+Ztu"
     },
     "2026-12-03": {
-     "iv": "gTR5R6nGRtpCcYlF",
-     "ct": "apoLvrQYejL44OeRoVuuZ9+OB0OXZGSJ8kKatohcjy60etHJMfvozNZGrZEjzjS3"
+     "iv": "9YF6YY9gojRCxMom",
+     "ct": "lSyhDx+doZ6ZMknkq+nxyjkpo4fhzRq5aB/JIC59Ol6UXps0rOCe6GAcM7exqLZv"
     },
     "2026-12-02": {
-     "iv": "yJ0uJbNWG3K1yYCW",
-     "ct": "Ew/gOV2TzNNA6VoNVnz8rWD/s8O9dl/WQQtRcE7zRqih9aOifcyb5VONIx5cX1Oe"
+     "iv": "CGesZafssTAAgp1n",
+     "ct": "rRnbIXygRJG1um6s/GaM4XY+iX3MFXvC39zgXOl8Iw7jdAUZihWbKhBYXT9mpwhC"
     },
     "2026-12-01": {
-     "iv": "gVespJ9M038/0yVN",
-     "ct": "wd4h8XD0t4XnbxxmtLPcsEi7w4XzuNJ4avWHfipVq1rCC+IZIACVNYZ/OXC9KtNS"
+     "iv": "frwpt3eqBxaKv/w5",
+     "ct": "XjWLG1pX6ciRYqOD6OZ3kc6L93cKd1n95nozlsH/lKKb5NExQy7qd4qzSyyl1lkS"
     },
     "2026-11-30": {
-     "iv": "0dplV+oUB4nc05fa",
-     "ct": "FgnbBUgkmgJ5qNaVOqJr3GkytAaiVD/gWGmAqz28UPihhKX8yXHBYlYoliUpA6NO"
+     "iv": "P8DSqvc/xSqJ7yZt",
+     "ct": "RaaEh6MhTWRvdnk8JPvhTPGoOqj9zSk2k3uyVBZuvNtoRXhQ9vKSFmS4778FsLbu"
     },
     "2026-11-29": {
-     "iv": "afLkbtFhZmcWMVj2",
-     "ct": "AyjLBOE3KUrycNMPOZwRalQ9Yua1EgZfwmlbVXYUSTswevQqscEEWHVyqKwEyViZ"
+     "iv": "Yhmlsb3MUOE5EHXg",
+     "ct": "Bk5eOGBR5abJhoMfHAzRmp5sUCUrL7EKYG1KfP6cOzctn3Zz4h0k7x/GvJ7BFWTT"
     },
     "2026-11-28": {
-     "iv": "DmA3REtL/3t75SX+",
-     "ct": "fnYGfeydxDk+7FrIiSuvuFfM6tI+HwHc+pOeXuu/OQBaAzAFwcvf8ES1MO2GgXnB"
+     "iv": "o3pFs/Lk68Z5Tl4w",
+     "ct": "jN7E5aHFDaTdvrcWNLX5pJl0W0eZ4N74wcCHiLOXL5mkrbtkZMbszDEpvcOF072T"
     },
     "2026-11-27": {
-     "iv": "vOhJ5HFBkb5euIG4",
-     "ct": "UsE+ztQ8xFd2pwMLBaiX/Sk74FAIrQPpKDwM7dl5/zF5l2zJyUHYZk9EKsKAoAon"
+     "iv": "3i8FqJE51up2mybu",
+     "ct": "bOdgah2av3jFY7CC0n73ZLqe9T/GMrelAbrCNJ3tS1z0Ph2/1EPwR3HYuW0r+gVC"
     },
     "2026-11-26": {
-     "iv": "7iaTdeLDCq5Dnj+H",
-     "ct": "GZPsV2YtKwwmNT7YPhm95csR+zfVyo5IN0TjyY6cwnxk09OsVgxZmopPDlXQasb7"
+     "iv": "cN0LzbhB0xffxtvM",
+     "ct": "0veKTeWlW4H9QdBfmbq9eTNyb6ubSjKMI2cZIVd5bjblp62+vzdTn6nU4Ipnc9cl"
     },
     "2026-11-25": {
-     "iv": "W5D6IRzf1cMJZgVg",
-     "ct": "sfkUPxKnBtzFSOOTLTmn+siq2AkbS2u7F3qsOut3WtUkR0tR2G3PZmyA/vLoW07e"
+     "iv": "pqjHLmHf8b3udxhS",
+     "ct": "cVReFYMVJu7iMHKo4IEET08rcgf3v6Es7iRne1/fAa34fWWQchXnPQpPGD6c9lPp"
     },
     "2026-11-24": {
-     "iv": "FuBE3wxxFV5yaCZv",
-     "ct": "oax51d1s/vAcuA/X+dw7uzwZubJKKQ8DFxg4FnNrKC/p6hSJO5UV5Z3JLHO5TN3u"
+     "iv": "vdxWIW11v3x+ludm",
+     "ct": "fqzYmQuvlSvuc9f5UOaCgE93t3ncsdZuRSilDggi6hl8Z3uwqeggU9vna1DNXEO+"
     },
     "2026-11-23": {
-     "iv": "FPS0eflavnacKU/2",
-     "ct": "7e0y8YSVVfRAV/eE6LvUZKpCzxekLESXaqUPwnff1jYhMz0/XCkoDiDzlsISUJLb"
+     "iv": "pZ9mhQ+265eMgYRw",
+     "ct": "hY/3BiOPiva1Rc6i2es0ai42zAOWMLmjBnY7XzwOu8TYiXsBCN91bJPPPgHVZf6L"
     },
     "2026-11-22": {
-     "iv": "jskuVN4wS5qB0OQe",
-     "ct": "pn1PTFM7rPPKUSZ8Z/Fhd1Rf58BpscW7qVkBI9IjMqe85IrjlXWtXYOs2wOminRI"
+     "iv": "cfO1d8f5H5cSiVqk",
+     "ct": "ssVpjuv/WwBGoN3C3Le6vk+L9Cs0F+TtU2ULqMtsWkdT2FWhNVse++pdub83rTdu"
     },
     "2026-11-21": {
-     "iv": "hKAttTfrg1lg+B7I",
-     "ct": "0yEhaSUIj+Ys/bFiY7WmFhlyzbXfPYUq905mgolorSOznASTEITDvsWKSHKfM0Ly"
+     "iv": "1W8NkOe0sjzdCltc",
+     "ct": "Fhv2wr1x0wP81VNovWah0VCccm0QN3v9NtOfemCHDIilQhXK87BmdcMxHMCT0agh"
     },
     "2026-11-20": {
-     "iv": "ZB46kWGQaMOsLw+E",
-     "ct": "9dttw8SU80t9hFP6YLWjVErzwOFC5N49afG1Ei2HpzNLvXa0PPZM4ssBRTiWEEzR"
+     "iv": "1jwFDOUrAIy6Iapp",
+     "ct": "rqOxN5iFG09g2TC7DZEy/T+PS1Y/W4wqWnmBlCXZfAJgwObKv84sTQga2sDXN3Rm"
     },
     "2026-11-19": {
-     "iv": "NCzhHUURniV7kM1T",
-     "ct": "rxPClhlCV5aC76U0aWHOrXaENJU/No754kZMMAcqlP8mkUUJaW26Jay/AS/OotAP"
+     "iv": "6MQm2G42pMfBGh5W",
+     "ct": "bypNwJqdoYid7Bd64kXn83bh8nj0B2qaEFtELPH4u/Jc/j4D5TR7c6EJdYzXWFsw"
     },
     "2026-11-18": {
-     "iv": "zzksEW5pUMjmCdsM",
-     "ct": "LonYRyzocVEt1tbjYGGQh5e3YNoir4VuNWQlFVfup93O803yNd3/o4B2h1hz2x8g"
+     "iv": "wlrukplHHllW3zvp",
+     "ct": "5gspaabn7JVSEacf2x1AQUYIqFKB79hJ75ZbHi8o3qxVeWDzwRxtZcGoY7QgxOpb"
     },
     "2026-11-17": {
-     "iv": "iicSioNdECEPrdil",
-     "ct": "zKL0tH3KrmKB9A4R/hIrYJ6bWRO3Gd0gJVfsvqLfFZ2QhCj0aL9wXSEhWOFIYtb0"
+     "iv": "15QN1qxUaJWbxsHF",
+     "ct": "GdKrJvxlypbwzrEGB6cK4UJGpCEEoBoEY9WAuCWwK40gmg9/WXi0SthK37kCaN1M"
+    }
+   }
+  },
+  "2026-12-18": {
+   "salt": "twBWFCvlekHkm5TEo1kI1Q==",
+   "iv": "ZIRX5uCh/JHxZRnn",
+   "ct": "jBLUAey84jP1Yqv+Ilw9+EfkV3eVZuKOpzj3iHMEYzQQPDjZRnCj58kzoVrD0qHY",
+   "atras": {
+    "2026-12-17": {
+     "iv": "lnqvnoZEp4E9bSyT",
+     "ct": "P3wS9VhRMVGPudG6CvUvTKpZgqH7DLAmIEQ5UMfdtz9wEY4vm1nkK7wewqedHVwN"
     },
-    "2026-11-16": {
-     "iv": "Cay4kHYdFzEWZPDr",
-     "ct": "P4t4FfOoi2S7WYmz383UeXQrSThgc9cZ9VFctSnq5d8ey99WmWNl4GwiBp+YHCmS"
+    "2026-12-16": {
+     "iv": "ZL0KoAeKPdBFM8OT",
+     "ct": "pRaTPPQ+CCcSlu3i0XPCKB+a5D5zlVXUwSF+VDtac+g4OK24lGXSNR8K1MDsZe6S"
+    },
+    "2026-12-15": {
+     "iv": "ToBV4+/5Y/ic4/yG",
+     "ct": "w3PikQXj/2wc/zrsP3HuEDmAV2u5bhp0FSafxSelMkER1EMyorjgpllxutwho73o"
+    },
+    "2026-12-14": {
+     "iv": "71Ec6cOQX8KrzXai",
+     "ct": "SOPkckVZujsiu/zglKh6qtPly2gqUgoY2sjZDPf5ckGPIinsLZ4jRp90VwzTpWJ0"
+    },
+    "2026-12-13": {
+     "iv": "1a9uILOpZ+IshM/d",
+     "ct": "GaYSvclwFOScIBmPsZtQblk8i8P4ng0+V+AwBq8Y0Zwdrdbv9dQzWX6iq2OYZSPq"
+    },
+    "2026-12-12": {
+     "iv": "zvGuPEYJtUDfgM9f",
+     "ct": "gXvoWcFKev+5I7Foztz1vKtfFJccFbX7ZTWLOnCiY7DCKJfMEO3IU9vSJS8yoF2X"
+    },
+    "2026-12-11": {
+     "iv": "oVuvG7sKo8u65cHj",
+     "ct": "+zEqosj00PgNOXH+dsj3C93YKrj9u0UBjwErjeS57ywkbipqhkPCdV1xjjApKq6r"
+    },
+    "2026-12-10": {
+     "iv": "hReCz/Uo2xRJAZFc",
+     "ct": "Y+bnpefNVsuAn7GIMa+3LpWzuat26zp3iMHkjCDMCGglMigHf+FZBoUg/Ol5dIhw"
+    },
+    "2026-12-09": {
+     "iv": "g61rcFZcyyghlVoY",
+     "ct": "wKkYVdVngX56uMmW9xV8d5dvlJFoavS9dsqS/tuX+3DnWT4L+QXRZyrojORhnPU2"
+    },
+    "2026-12-08": {
+     "iv": "HlyZ2VOPXr7Msc76",
+     "ct": "Lz5rEY0QgbRXGIOzokwgsxxJU2mogL1YKMKOca5W23tvjKEllxjpzEYNm9r63fwr"
+    },
+    "2026-12-07": {
+     "iv": "o4rI7C3oVfbQbkgo",
+     "ct": "G7MnyeBrjJ+KyPNiasFsMweqHVbi/JLQzszzmOvpg56UJPUVtUUhvTIRidlprvsb"
+    },
+    "2026-12-06": {
+     "iv": "ivJBjEgiuZXwtNgN",
+     "ct": "r4g1TtLZJ2c9tPXm7YCdLzRIU8KZ2YD96MqXiE5gfPYXpMN7stYZ92ftp7wv8ZR5"
+    },
+    "2026-12-05": {
+     "iv": "PWp5MK5yGSIOYGGq",
+     "ct": "FMe6fw7fmJPA9MUQJB2MOgz6vAbaSx23dCPLet0Nt6exmdpqrdTBUUGTZ2KhXmhL"
+    },
+    "2026-12-04": {
+     "iv": "SQKUTXL3IN2rSdoH",
+     "ct": "wkFmDeMgjngR9iC3Wv9vLUMOTkbK5EXaD3G3QX/OVvFn0M2l3NFOqcqxJhTZqzZJ"
+    },
+    "2026-12-03": {
+     "iv": "2/IIq2zjnfLqudE0",
+     "ct": "eaCk1NtqEQBx3Y9SzoJUauVIt3znDCy1LlyA1Ggo03or0PAvolRuJLVtvSsRYzBL"
+    },
+    "2026-12-02": {
+     "iv": "AJaueZqufG4rru47",
+     "ct": "3bgjIXTWi6PbB5Tu9HYVyEgNtkitXvhf7epV6GqufL7vo+wQV+GYVGXS1CRgAaWE"
+    },
+    "2026-12-01": {
+     "iv": "VvrteRhC9crOW5Py",
+     "ct": "7NRT0W/2zYlpq1+wzOAo/tS6zh7qUxs5j+enh9FkVFLzCYIvsrdQLoiKA2WvzRC9"
+    },
+    "2026-11-30": {
+     "iv": "7Fzks8Myru/ddEJU",
+     "ct": "LbyhUF7jcOxK3TOAZg4xzYh+M1th83pofeczYft+8IDt3Q3uyAQSy+xUQmz2HPRW"
+    },
+    "2026-11-29": {
+     "iv": "q2p9BvASphN3Na1d",
+     "ct": "VN2JYiQd7Xq9KRi0J44Zu4KvXmnyizI1XHNwiV5oRJV7OzmFDUbEi4TJrevRm9Xm"
+    },
+    "2026-11-28": {
+     "iv": "wUF+jvUgofDGXlXR",
+     "ct": "nMNn3Bbgf5NX4DX41rJvMrUsj3IBTDRfLzFFb+xJS+pvmt5WqcSO3tXaayRuMKBT"
+    },
+    "2026-11-27": {
+     "iv": "yP22K3OrvV43FrXL",
+     "ct": "H4Xy7pEuf5Kwnz9pWf7aVeq28P7aNX+C/eD2avtflwS7eRSxny6MaBIdH8RKqmDn"
+    },
+    "2026-11-26": {
+     "iv": "bDYtu3m58xou0hDZ",
+     "ct": "9pXkUmRd0slxbJR9Zzr2aT3AKdRBnuptRHunMX/V+pXJ4QZ9SOGX9RbP6C/XvIzJ"
+    },
+    "2026-11-25": {
+     "iv": "x3hF+2DqtxkIXtR6",
+     "ct": "d3N6A7oLcLV0DaU+98JXwhQGscC1NEs6U1glH3i4VLDMB+2VXAfP2pHoln9Lz8ha"
+    },
+    "2026-11-24": {
+     "iv": "Dvs23vDV57JeYo2S",
+     "ct": "gGYHceyKAiOArQ1C1+WrVCjO48ZWw8T0U8LeBN87ugP4cBk+RnD9p6vKqfshphBk"
+    },
+    "2026-11-23": {
+     "iv": "wbImBXe6t5EKdYR5",
+     "ct": "K9i47oPdddhEyrY8DEIu8gQvKcS67eZtLpi5V7WrYRJznXD2OxNfb6xnUOSo5AOw"
+    },
+    "2026-11-22": {
+     "iv": "7cqP6ymgyp3Xodtf",
+     "ct": "zAMO77ShY05kVTxytPgEtP1jHM8RFXfrRFqS7CAkBSYUfZp0Z+54zOYTwB1mlNyD"
+    },
+    "2026-11-21": {
+     "iv": "/RKpCC0/PDKaOe30",
+     "ct": "kEuOqCoij1hS70xHWwvP2+D5TNmhIxe8FKD3b2W3tx6PAtnBAYepEbEvIph2ehmb"
+    },
+    "2026-11-20": {
+     "iv": "ZhzUn59ODJXtH3bB",
+     "ct": "bxCI83crOW7z8kaO24PxLv8N1JrsO3U8458coSeUORS226DZlaP5aIcwlVUoglYd"
+    },
+    "2026-11-19": {
+     "iv": "WUkm/6zDJZQH/rdp",
+     "ct": "g01R9uctuvmDFhJ82h/iXy2rcw6psswapTYcWImArkEFXlri6mchVaL8Ae8bJv9j"
+    },
+    "2026-11-18": {
+     "iv": "FRfrY0ac0LIFG3Dw",
+     "ct": "7mSCXU3bK0i69/7nnJxcvdxevG1FTRcs/4YdOx1HRrO9aWIEyrDWTnd4wg5IoIhf"
+    }
+   }
+  },
+  "2026-12-19": {
+   "salt": "dtD17350eC8cGr8McdlS2w==",
+   "iv": "n37Dcva5j4ieFYxB",
+   "ct": "CFiuFcuxx/mKrawrzu9k6lz2KIsjTPMzF+Q5u7dxwp1sKWJblEjKV1dV1oL60FSt",
+   "atras": {
+    "2026-12-18": {
+     "iv": "XLeWHaIsFRfXCktD",
+     "ct": "ODoYoS1+vRqDi8wfDYimw1st6ryn6s/5EeTfWUzuU5USwoYfRjjrXhlv9IJU8E98"
+    },
+    "2026-12-17": {
+     "iv": "+FUwK8gZFJ8BevRW",
+     "ct": "EvvgEWOQ3ZXqd7Sqazd/9E8UIbr6U+jfpJ02ar6USlETUojrJv7WsHwrDm4D0d53"
+    },
+    "2026-12-16": {
+     "iv": "LBkylrdINTlruL0j",
+     "ct": "iPdhB8Q0CxwnP2H4Fs7FVsPpDyvROPKCT5xwTg23F8egk7UsQ0kauPWAwxdmkHPU"
+    },
+    "2026-12-15": {
+     "iv": "Js24ZnIOFgwQ9c3S",
+     "ct": "SCLXLAap532D7HEthosavzVyc1PTKKuC4M8opHlbo2ylLBnxHQPyceexAgzTdUcf"
+    },
+    "2026-12-14": {
+     "iv": "OFKN1cXpWtWSoyBl",
+     "ct": "qxTwjgV7DkjIRUpZOgHbBqaY7iNG9Lliy83nD9Ffpz4IWsrXkQiDrsAG/Vr7bzgT"
+    },
+    "2026-12-13": {
+     "iv": "tMUuvDzBgt0+TpEp",
+     "ct": "MPtFkT4PTm6q/fPf8Zw+FquFCif8awdvqUMzc3cZTcr+7bDHbdDhQyauBl/YhuWr"
+    },
+    "2026-12-12": {
+     "iv": "yNt5xgKCiBwdPXI4",
+     "ct": "8WrfKfArUwWZZRdYr80k1GpM66gMs8+KsMo5v6FZrllrwc08Gm5PKP2TXJSPaTG+"
+    },
+    "2026-12-11": {
+     "iv": "tsD6WQfZavItxTdL",
+     "ct": "UA6KPA/XKW9LyLCHLxOEpL2+8bomYPqRr9Leu32AfF+DpQfgRKfjBBRsE2c6XZiz"
+    },
+    "2026-12-10": {
+     "iv": "gbOLfKQCzyuNtSOg",
+     "ct": "Lpd2jjiYHPmdWOWjXPBeeYRe8ozdBwx8B8AFJxuZmEV1OkboFAbKKmqvjXVi9rtr"
+    },
+    "2026-12-09": {
+     "iv": "5yvExXWGcBp8hWcP",
+     "ct": "jgT1Ku/orKfG9xkYt2NVRnvA2GUY+s4Y34sgnOpK+/OINscIwd4147TskO4bAM2j"
+    },
+    "2026-12-08": {
+     "iv": "kekUHME4NYsNEsva",
+     "ct": "+OYotNfqXaHVM3q3wa4hJd+KlXHEZkknEtj78h/r9iNrInNJ2KxyBRZidIcqiEad"
+    },
+    "2026-12-07": {
+     "iv": "cl1Hu0B9pxS6A8bO",
+     "ct": "fYovbrfbci5EJSPvViy2V6XOZcWle80XCCOUc36AgeUrVdH27MZfzOD28GHIwm1O"
+    },
+    "2026-12-06": {
+     "iv": "p2dP6XGUKveGKxQa",
+     "ct": "KG4+30sgCX0unvsw1vuMOrFYr+wPyMy3GX9O9q/2rLLGD8dCCmhqDaYhzIyEjEkM"
+    },
+    "2026-12-05": {
+     "iv": "rGgo/fnE4UB8QOr2",
+     "ct": "Tg8i/5Gpe4FdaoRFE+VXGykMtRq6Tj2v2TMWaA7nXx8HBRvODXOTzRa4fPcNoNsa"
+    },
+    "2026-12-04": {
+     "iv": "glGnQYbArtE0CeI3",
+     "ct": "bDvnwm1vyoQ6ETHPK10U4TYKvMPsJYd/ATrfdYWUAjgVV42M6Y3car8ZsA7jJUSS"
+    },
+    "2026-12-03": {
+     "iv": "7C6CyRgZSCbhlUq/",
+     "ct": "C1VbLQK/LRHVpKmLf+f6/16La2QlrLqlHvT3cgNCMinJfX7CP+ryUUPgooFdpxU2"
+    },
+    "2026-12-02": {
+     "iv": "B0AwtYt6iYezKrRC",
+     "ct": "DAfkqnaMqBLqEHilHfrlUp9snw0FpH5WAB0cHtuDu5oMJ5P6zrkYu9suW/lj1jkZ"
+    },
+    "2026-12-01": {
+     "iv": "ZJ6qjPAlkU/M1fUg",
+     "ct": "xocti19EK3DbhvaytJWkBV5kU6hcMY3K1LJ7jlPnE1jFAL8mt8XDIqPCfnZ1DSr7"
+    },
+    "2026-11-30": {
+     "iv": "Zb2urwI90tdxo8CQ",
+     "ct": "9Vm0GwsV3tP0DBFYgyEgbKu4mEBtO4TjPzWU9onA6ip9Qv3QmzY8TK8eAteWjQ/3"
+    },
+    "2026-11-29": {
+     "iv": "e0EDA6ZfUuy8jK8c",
+     "ct": "/JD+PG9ushMVcPtaxnNqpWXWk5BTwY9Na8HyCgZpS9dSQwcX8ddeRDroL9NiNx0m"
+    },
+    "2026-11-28": {
+     "iv": "vnO2L+t/f9HwdhIn",
+     "ct": "ODp+JHMsKNQ+xzYxogpyHwyq2UrnGEbddHOvqng6m9kL0+FdNwvrnAi7AdiQ2kay"
+    },
+    "2026-11-27": {
+     "iv": "jTQPSuiH+J3LS6m8",
+     "ct": "E/zbx38ZZM87VQlU+kql8i4fvfFFHN1XScSO9a3btqjVLQDIFzHvroTHSXiqSR22"
+    },
+    "2026-11-26": {
+     "iv": "TC7diYYrr1ztkDKy",
+     "ct": "DAqLEPU9n47e660M+r/HS+NNQgQK+dL14UzRvbg9qV2BGgL9uKb+69aZ/QMteSCB"
+    },
+    "2026-11-25": {
+     "iv": "IBTDojTo/5SkkAhA",
+     "ct": "rlMp3vLxDfRmJUCmFykKefNalezJAke3fURXOZ0TYKsJARBSSzlVZS2tjAC+kpVU"
+    },
+    "2026-11-24": {
+     "iv": "spVF6gWXTUV8oTQa",
+     "ct": "mD3sXYlH9RNZlB5+Z6V0lIHgG0cEIOjqVRe1cbOieU9+5ZSBJPPr+j+13/vgUe9W"
+    },
+    "2026-11-23": {
+     "iv": "WYZULmFBRnNIYId5",
+     "ct": "B82lrwvJytn9HGvqB1qxAiHSxguaoe3x1YVs6DA/OYVgqdfHQVmS/g8pXnePtooF"
+    },
+    "2026-11-22": {
+     "iv": "/3jk8q+qGjSQ2cL0",
+     "ct": "yeHBoFwAPYySEMbNMs1XjYArNhGpeIcGT7N8oAbBfQcZIArmLhDow3ioRw/XErKk"
+    },
+    "2026-11-21": {
+     "iv": "iy8UkuAQWERV7MQq",
+     "ct": "g/r1Sr6l+uZTrKP8joCrwzrUxQPS5C8ANkazaHt+9a/1v2THrNqK1qaZ40VWeD1v"
+    },
+    "2026-11-20": {
+     "iv": "itl9NcL1BlNh74Nx",
+     "ct": "qT/POKiOYRG4j7eKbxtah429xjoZqwxntCr/MTfBZGWM3t3bl7DwStzQE9jB6/Wm"
+    },
+    "2026-11-19": {
+     "iv": "rjYcSrItE+9v9Ctz",
+     "ct": "IGY9uHZ4uqEDSuVAVbiF0CVxmUcVh+/rI57j5zATvRwLEsYnBxaew9CFTHxEB6vW"
+    }
+   }
+  },
+  "2026-12-20": {
+   "salt": "dHdZ4M7T+v3AnrOl0JmZLQ==",
+   "iv": "e8bWs23MZzagSRDl",
+   "ct": "bSLNH43qTdr6nvl4QwzKzdwsfp4aX+INggxIzm3Doc6AQZ+SwgGW2lF4BeP8IQWS",
+   "atras": {
+    "2026-12-19": {
+     "iv": "laPq8zKsXP76mAK2",
+     "ct": "ksrVZ+ABOYK4l6APIyKQkqu+CpyHNkNB8Aw1SyZjXmzo1OzL+H/SuAeQ1jv3X1b9"
+    },
+    "2026-12-18": {
+     "iv": "u9Tb9hjPhREBNCj6",
+     "ct": "Xe7CH/iC7k89pYBpxJripgyrZ/o/Qu7/m2RvqzWUWTz3WbAAumrPL6slQtdeObSB"
+    },
+    "2026-12-17": {
+     "iv": "zJu5pNATuGwpgzg+",
+     "ct": "KG+8QAM3OtCQ7Rvmzdq37aB7ljOVO0bQV7jWf92et8MbLa0si1no3kjJ7BwYVUC3"
+    },
+    "2026-12-16": {
+     "iv": "vsKWnsHr6jHsIs+T",
+     "ct": "WHkIzqkr/kQHWnDdvdKmkAJRcbEFZHQFoGCY4qLi92RCh3G1p2VC2kZYoXbKfWOj"
+    },
+    "2026-12-15": {
+     "iv": "TTVIfxhvZra67Gdf",
+     "ct": "nfo2b6l5+j4hFW5Q4xtn120g2heSraQI9gA1MyZLV1pQstjedO2fgmdnzEtGr/jN"
+    },
+    "2026-12-14": {
+     "iv": "dIINK3LZ1mmQECaE",
+     "ct": "KEf/t5cSyLl7wK8wSXMUSAzIMNSxg6+bAXK6aVq6cqkmi4dze9DGfw+9tXZAEL4D"
+    },
+    "2026-12-13": {
+     "iv": "CYmAeUw2PU7OJdN+",
+     "ct": "Xf9odk6QQcZKGeAj9q3ZOxZzoy3auwzHAE4pmrMhICZuagpeKbMePEfj2Hr6U5Tl"
+    },
+    "2026-12-12": {
+     "iv": "CB1caS+rVPOK/cNB",
+     "ct": "0m7YOCXZHrGtL8H/DPSLjrWbmkj5l4FvVeqnMnstJT2Kp7NVZNHxQP35F0yyNWUn"
+    },
+    "2026-12-11": {
+     "iv": "hecopBJ45xJYDoBZ",
+     "ct": "xW68t5bCHq32XVOSgHvmwmASTbko3e4tInvMv/DgiPN1UvHCcxWG4gDePMUaUM+S"
+    },
+    "2026-12-10": {
+     "iv": "sK9E84ple2yRJYrg",
+     "ct": "VXGEwnC0aJlkAgK2sEFHELYNc4boO0BfOdp6QeKzQTxzAh+gN4S/K9xU5CBsLtNz"
+    },
+    "2026-12-09": {
+     "iv": "bTHVOKTExewEJHeX",
+     "ct": "Q6Pp55h/Pi7YFG20iptJBfUGl5vI5R5XW7bIoxmmCuZEGXlF4+8hplyy6BxbwN8u"
+    },
+    "2026-12-08": {
+     "iv": "EQV995IUKYF6XCyd",
+     "ct": "ltEQMoYKetG/71h+6qQDqq2Iz+pjcLBUd0TjmQdp9VOX7ktbB5U6A7yY0p4CLsAg"
+    },
+    "2026-12-07": {
+     "iv": "lwpcDfQDy6nvPqpM",
+     "ct": "3F7N06avVFacDKb9fNCVP3cYDMrgSfS7qmYzpTTxtqELMdGqKrPYtZl96AQRRdmA"
+    },
+    "2026-12-06": {
+     "iv": "54WFaRjhB9auM1ju",
+     "ct": "5EHR6mpxu3FW01DM2GPrRZz0nDTYMO5PSs+BrEpeA2CcqN9lqyhK9r8EP3S4Emky"
+    },
+    "2026-12-05": {
+     "iv": "jen6H1vhXy6WyH2+",
+     "ct": "BflRP9YGF1glyL4gHPPEmZeax1FfEW/ZrX8OPpy7Ggl+CjEJskbqZoFZMozFaIKS"
+    },
+    "2026-12-04": {
+     "iv": "u/B1AVMPVkMryG6b",
+     "ct": "Zy7T+F1joNQX1iCjCJLuX1Av/a2oSyMEfrCehQcLC1l2faJWRb65lEYiS8Xs9jb3"
+    },
+    "2026-12-03": {
+     "iv": "25ShkPThAbz7tK9f",
+     "ct": "p1uXLjzypyZ4IFF9TYsm2TN720jtRkNbP9r82wqhPLjehNVnsRgu+laXJ4GO73NC"
+    },
+    "2026-12-02": {
+     "iv": "Qo7XfdqdLorM3YB4",
+     "ct": "WbYMUvLeoOJPW5JQ+mAR3nXnaKfmRzTB6yFRvLgAI5y0ll1aYCMJvEC/UYNfk/sK"
+    },
+    "2026-12-01": {
+     "iv": "y+LhKdbjrOIXeKaS",
+     "ct": "6T+RAklQU/3W0r4zC1bkTnvjtk/Xr0s+RxXark61CkM6c4bXniIBHCmxaJPXLvDH"
+    },
+    "2026-11-30": {
+     "iv": "MlpHMqSHpNoghWY6",
+     "ct": "MoJiwpoGTqMahLCB7ZIS3XUk2bI+Q74ukM6qlrWVX/sIro7PyYqyjt66AZ3Dd/ho"
+    },
+    "2026-11-29": {
+     "iv": "lD9E/EM3mS8aHfeB",
+     "ct": "fuFZ0+o+hb0qTIugndg0ScwpH00ujMMaEarq/fu4eCvYMWyeconbw02CyiJt/ges"
+    },
+    "2026-11-28": {
+     "iv": "ijU/wUzZ1zRfq48P",
+     "ct": "iY1Oqu3LAbR3NpuJNCYjZVyV41hr5kskjliV+lFJMkydW/ytsfb8BdEjbG+DVIRx"
+    },
+    "2026-11-27": {
+     "iv": "0anpL1TybMrSiRqG",
+     "ct": "0q7JA34osgS29c3USFOaIUGL8dJszJ0+2dbAGFl0xqAHWZx+5Q5OVk1UlPEe7kPN"
+    },
+    "2026-11-26": {
+     "iv": "jbj/E3gmEVzCzV2r",
+     "ct": "4DJ5gprYSHeV6QZYq/ayrenx7q0RjOO6171dYf5k3l0HMM/xLZURpAMBfgabiHIa"
+    },
+    "2026-11-25": {
+     "iv": "JkEYfNakIxVEkG9j",
+     "ct": "qvFgqX6UnR45M0Nej41k9EdI54MCIDFQeGobcgA6u3umeBqahOnhvqwWRQqi+cot"
+    },
+    "2026-11-24": {
+     "iv": "AzDSXr8eMHnShEzv",
+     "ct": "JxPU4kyudVQBM1+QP0gpF5QwIbRsdC0sdcuZCp/FSS9mY/Fh0u+mEYWcyHoLgr7n"
+    },
+    "2026-11-23": {
+     "iv": "HLeUGpR9OECbal7y",
+     "ct": "6nFW58OE/bv3dFmAADHwqTaIPtPlGV97inERGcCbchJDDft8csZPKuSxHXHyLUd9"
+    },
+    "2026-11-22": {
+     "iv": "Yh9b2FnwPpAwchUX",
+     "ct": "d8n0KIEcU7+SEuGxYWSlaRf+mTY5FLVH1zyQ1zGGcZkBS2A7v3CvwRtWTWTaLHRK"
+    },
+    "2026-11-21": {
+     "iv": "bQ6mdBFN5nzdgiAH",
+     "ct": "eyeefUC279FzghCuMIQWV7DcC30AOLM8HSlou0DsJAfbhhukTQyC1P/fbkm/OHbD"
+    },
+    "2026-11-20": {
+     "iv": "JseTnbKS0Y4Oy301",
+     "ct": "5EyODbOMZTxW1rQ/Y2wdGLFuw5BjudMC/ZSyKrecm7+aYzaPLJivSeNXlp+4PO/x"
+    }
+   }
+  },
+  "2026-12-21": {
+   "salt": "MYj7mL2w5fylApL6RzrYhw==",
+   "iv": "XWyU9rr9B5cifDRm",
+   "ct": "lBMGiKyVpT9IgwSKU07S5/01aYAl3gf6zlodLJiWmzLHOd3VpwPNOvhZksI9Gygk",
+   "atras": {
+    "2026-12-20": {
+     "iv": "sXIvoCksoCuOyuR8",
+     "ct": "x89P0wSEZZm8zdX6icJd6O0DQMfJI1bhNRbiDrB+Pe9oVCOTrsV4MVoAmHCb6Nig"
+    },
+    "2026-12-19": {
+     "iv": "jzpwJUU8uMFKTDTN",
+     "ct": "/QDnZ5EopIpTWYwXKa6aqI2i/QJMUV4yaNXgfzQAgfPgm/bZ9HAk17V9fWaRlzFC"
+    },
+    "2026-12-18": {
+     "iv": "zSA7jWCpfZ53szuL",
+     "ct": "7JHduJ3TZxhiH7GyPPObNr6D39ZokN3lEQmeUGNNMyN5VuoSr6WarnQwdnGHkQ9k"
+    },
+    "2026-12-17": {
+     "iv": "PtBtfdfUoRh47zso",
+     "ct": "Eufz3SEAt7Qd2xEBlg1Iuuww/p/O32R3TY4xG7pxUF4rRCDO70svSfsAN/87Ny8V"
+    },
+    "2026-12-16": {
+     "iv": "oZwgjMaEzPV2bJBD",
+     "ct": "6HDhbpCJUCvtOox00ItLoGn0AyljOvpRva/+0r+WltmS+QduLuzpNar6Fl0O7AFH"
+    },
+    "2026-12-15": {
+     "iv": "wrio4fj7sL2XOFZx",
+     "ct": "p3RSHEyrtNepBsRrbcHbrLXJ76z9V/lUZhgindFemF/z1YFCcAmvbKyuOGqcifd4"
+    },
+    "2026-12-14": {
+     "iv": "XBYogts+1iPagWXA",
+     "ct": "k+wua7dFtiuaKh1NlmIKTttSDsgsX/0cq/mIxt695wM1zvqO8I6uK6nBfM2ki6Lj"
+    },
+    "2026-12-13": {
+     "iv": "V42+bLIgnqi1WQ1h",
+     "ct": "/Y4LDU3GD2nrM7BMifSS08DaTLX0Q2LfS4IWP1MgyxbXB57T09vpH2Mo9Tz/A2r1"
+    },
+    "2026-12-12": {
+     "iv": "FPH/Cc5Q5mTV/ZXw",
+     "ct": "lOUFhiNFwbAgOwNADS+ik3t8j5KwLy74NWz9Kt+NwTqqUR9aZTCFvQuIry9fhnCy"
+    },
+    "2026-12-11": {
+     "iv": "Qwb4Tm5Fk4kFL3FT",
+     "ct": "oPvdcIgD07N25nFdaTjtdFJa3L+pFF01Nhv9VIUZM19OXagU7DZZ6fU0Jb3qVgT5"
+    },
+    "2026-12-10": {
+     "iv": "lVjBD8qhJ365/Sn3",
+     "ct": "PLW1LPKBoJuwPWtz1L8XxJ77ScvwdnHydEAUhALn+IGH3NJpFqm55eeEqDgq/bEd"
+    },
+    "2026-12-09": {
+     "iv": "TO94B2mXeznBlro3",
+     "ct": "e2SW5pPEoSi2LYp15Pjg8wCZ39Kv3eYIQaq2gDVNgy2+Tjn44ajBAQQJbDqnAhLg"
+    },
+    "2026-12-08": {
+     "iv": "D2cMHcJm4IhrEw8n",
+     "ct": "MXxy3mIau7iPZ3LNoriIUrlGcu1XbxiaHmX202BDTNYo3AV7J8KwMueq/kqWYoG5"
+    },
+    "2026-12-07": {
+     "iv": "QDfiNJyEHXMjBv4b",
+     "ct": "8rPgKLyQIIYFdP7xYB0uQSvL+TNz/0M4PHLX1AiSmmML/GKX4oDz/XJy+FRwcI9K"
+    },
+    "2026-12-06": {
+     "iv": "q9t9sLrvthoAaTcG",
+     "ct": "drY6HAWt+sDlVPHPBfUcsYJLlTyr2EHxf0ebx19NP/gp/VwE6IRNXgNlsmcb+9yj"
+    },
+    "2026-12-05": {
+     "iv": "4hW4YjU7SV0c2Ssq",
+     "ct": "tw9HiKj2gyun1p4FiaysLSfq+FMSgOWgjR5CdDEonbIipxLvqyrc6Z63/ZpEGJZZ"
+    },
+    "2026-12-04": {
+     "iv": "oNuQ2yC32IavVPTp",
+     "ct": "AypENe+xiqbm/+8mGAuzNKkR4Ka0xq+kUl9ojkcqQiSZPwkF8g42PCJIRv1aa2Nr"
+    },
+    "2026-12-03": {
+     "iv": "Dxnl+UgP1f+7nwrA",
+     "ct": "8CYdOGw1Xk8P5jYX88rc4GUnVJ/MC5rekEMCjUEAV3zrfmjT6UZb4eHcplrKwUKA"
+    },
+    "2026-12-02": {
+     "iv": "+8EmPrL/bmT37jpr",
+     "ct": "pJd8cnhHLQDcpcRVnR4h7p4dvESn2TW8zqqEphxjDp+8fKsL8Ukfm/7Ir0GqMYRp"
+    },
+    "2026-12-01": {
+     "iv": "0NygKlxWu7LQRQd/",
+     "ct": "ZeqtjPOISNV07rnzXhpnUDs9KgNDAmHJ3JcH+EarwLOq8/Dy8fl97M2nmJyv1tE6"
+    },
+    "2026-11-30": {
+     "iv": "aI193uQEJczIHd0k",
+     "ct": "63qb6FypteP3wi90Yz6J1kA73RbBEVrXG7AW+D0NvEgI85Qvuz3vfaTvKQ/6NTIB"
+    },
+    "2026-11-29": {
+     "iv": "E/L61KG5zyhT+kSv",
+     "ct": "pVkoBp5BWwitDCBJJthkouPDFjLy26EVpcoGDCb8yNkMQWviD6WrYUkBI438RcTG"
+    },
+    "2026-11-28": {
+     "iv": "zCImuutFsrhe1ywM",
+     "ct": "jDrznrUZxz/P15SYOmA99to0BHMwJlqnLYO2EV+FKoXdbEuxoa2B0MV0/pbht6dG"
+    },
+    "2026-11-27": {
+     "iv": "cVYPXqZQYIMRepTY",
+     "ct": "nz3WnAayj70h6dG+aIm//ED5xe9JGmtrp2y13mx5WfwxGQF/mzMcGu+xYv4ecyQ3"
+    },
+    "2026-11-26": {
+     "iv": "iHcKRdgU1ppYPJ0l",
+     "ct": "72lFn21EIHgjNrhnUTDxmFjdP5lPOv8HHDP8V3pg2xrm4q8GKbs0q85QiNXgrfEN"
+    },
+    "2026-11-25": {
+     "iv": "WrMHS7fIPBUDsS3T",
+     "ct": "2AgaF+Lv9OVAjURs+GsoKl6WqQZWum1+tsPaW8hjcihk2csE1ttBT4zD0mCsQ0XH"
+    },
+    "2026-11-24": {
+     "iv": "7BS2VHFyvXymmv+C",
+     "ct": "IiG2qFkLujPWLCH4rbThFxOV/i61hxna3U7OEqX3MIOmXPCpDXgKL820G3PxZO6f"
+    },
+    "2026-11-23": {
+     "iv": "P/XBKaoaJCns2asx",
+     "ct": "gsz5F+VtPcoHq40dNPhM28t4bJtDTGwphZwhi1yxa2pfIqGyMxDm0oBG/dP2hQ+Z"
+    },
+    "2026-11-22": {
+     "iv": "QuxjgBipoDyYwnqd",
+     "ct": "l1DMaTUuNSgwFIOr546iQXoqNQzheyO+uxVXEliB8SndJHnN6lrB+Cgf3DWcfbbC"
+    },
+    "2026-11-21": {
+     "iv": "OfJGqPLUzByjM4oN",
+     "ct": "ng9sP0+MSjn+QOO6DV4VySQ8nSC7g2gY7S9Pjex2Ll/kF6m9vhwj66a9lxTbZdjQ"
+    }
+   }
+  },
+  "2026-12-22": {
+   "salt": "nOEJ5ED7ZKjOf8g3voUW5g==",
+   "iv": "Wa23a/iYEs4XKlxn",
+   "ct": "9iaHfN5qbRxxO7xM8YG0OgCXdkTv2JrAvUgB4A5rXvjpEq/4Cwx616I41ECetVDz",
+   "atras": {
+    "2026-12-21": {
+     "iv": "ux/P9MR79ESmjoem",
+     "ct": "w0RVu9hsNdhum8qagq0OYPxNOrKjeZEuUEEbIPVWIPqwjnMyMpsHSutPylPr03oS"
+    },
+    "2026-12-20": {
+     "iv": "GNdX70AMyhhUTFWW",
+     "ct": "AeuHrV42Now2fpvOhEVcAroO9HSUr8BKjMWisyYRw43vBYs49lDYdks9QMULoXzy"
+    },
+    "2026-12-19": {
+     "iv": "rceOOCebXBQyFNcE",
+     "ct": "dYuek9F2AYhQjUlT8DPw1qvE90/j9vQSg8QJdS5fGB3XCP7/7PUj0VOFH0gsCYm2"
+    },
+    "2026-12-18": {
+     "iv": "X1l3iFw3ZnHU3Oyc",
+     "ct": "/xkvgaikLuFp/+hdnMiohFMRAU9VoQYOnUoA9z4DpDGOs2cUFSUtKMW4HXcZJknd"
+    },
+    "2026-12-17": {
+     "iv": "kFLZn1NqH5/mg2X2",
+     "ct": "jN99mcinV5F+poiK7qgGFZxrowgDC6a7KzE02ckY62wgppya7H4e7KrxzvWhFRVH"
+    },
+    "2026-12-16": {
+     "iv": "imdzzITU18wnIm7r",
+     "ct": "n+XFZ68J74lWD3FqxeNkiYFrw7g6u4Fg8hAS5e7BBYJ507RZYTe7se3k2IeBQi4M"
+    },
+    "2026-12-15": {
+     "iv": "xmWtbIi3sBrcK5eR",
+     "ct": "rDRbsTE/LK9S0H6aJ8+T3VnlU5WmDt/OJS+e4l7O9PWlv4Lur/DqNtZxGR2uEdcD"
+    },
+    "2026-12-14": {
+     "iv": "xd0ptrkNlNS6CsYy",
+     "ct": "YXJlT+FZ8vp7Ny+oBxwcvvBwCyA4Kpe0dljkwGC93fiSATnPPArWY6sFEFQ0vtPw"
+    },
+    "2026-12-13": {
+     "iv": "mABTsLqur8qiBtqu",
+     "ct": "3/c1LlIRhhdkhNOg/MIM7UfFZPxSEDdTRK1KLq9eCdUT5ucSvlMf2iuYTBu1ABdd"
+    },
+    "2026-12-12": {
+     "iv": "0fTUBeNzMOQHcbGF",
+     "ct": "uMIgytU2D/oz86ZpfOnNVMVVEtpw19K2x35TMwdvZ3eNuNOBIxXMmkh9hlr63/yr"
+    },
+    "2026-12-11": {
+     "iv": "HVBk549AP/fO7mo5",
+     "ct": "wYq1CzMcsFXHoZE+MIzD7vU7IJH1lXbPS5AOflZGKcVcBNBTcHiVp9PtyREMBdOE"
+    },
+    "2026-12-10": {
+     "iv": "vIfgrARzP52vdL6m",
+     "ct": "annmiQ2JnuA3NnKGXIXfPERSWqZpoQYqfB/pcvHFLfFSXE7XbIWet/poSmCe8t01"
+    },
+    "2026-12-09": {
+     "iv": "7xNS732fuV+lZ4dY",
+     "ct": "yxwr7ZunWjU6gWo0yZJaJFqNCTHBdjYhZtr/wOei4JhgHF9AJ58PSOcTF1Ib6dn6"
+    },
+    "2026-12-08": {
+     "iv": "n99tOhJEZBXhEuWb",
+     "ct": "p4cUYecbSNNzkyc3ljh89JcM1OLYirTNZ/K/GQUDmNqgeiMAVhX1R/PWewZquDX5"
+    },
+    "2026-12-07": {
+     "iv": "sosz9Hd8s9lDNOFI",
+     "ct": "M9M/mjCwqwjbwqI0vhsFb+slVWfLjVNzyvaPYNfEt/B9aCvMXzkCuQ061XNWHx2v"
+    },
+    "2026-12-06": {
+     "iv": "pCjYSV53ENQXNfk+",
+     "ct": "ekQfjfvxzlkqrljDKTnDSvA3CWYogC85UY0rS65pxherUVlI61IeLPlq4AOMcDjZ"
+    },
+    "2026-12-05": {
+     "iv": "F3b64XA6ZvPr/2cK",
+     "ct": "Hu3JgK8wTPR5FuwZemxtScCB88qgpZGCtlgzauWQJRLEWxcAygvdw9/XE3Af5zPT"
+    },
+    "2026-12-04": {
+     "iv": "NCv0ah+EogE8fWzM",
+     "ct": "cIcjbSrYwQOIFzjVLy7SjKIUU5Z2Jutc259Hz8JZ7ByqzGeDJz8qYUwgTRMBvt23"
+    },
+    "2026-12-03": {
+     "iv": "jL28POLLyvYHyd5k",
+     "ct": "VIw9gKOHzEnElnGHjmplUKTvNFwNQJZZ2AVEBCZrGDzcqcRO+WGL3ufaPwWWW1gp"
+    },
+    "2026-12-02": {
+     "iv": "C8I2vqt2qyFZjxwT",
+     "ct": "ZNJw+gPK0b/Ti30EEZkpNKkVf6oQfeyH92+pbfqsY2JmPtMMrTr3BM05Dlo7MVeo"
+    },
+    "2026-12-01": {
+     "iv": "notrLli14ig4hDQl",
+     "ct": "TwoolYYUUyuYGwV3PpY7P7BxNL5MYPtHcgIoBAi56uP32gTQtdPgKXV8eX2OFDX0"
+    },
+    "2026-11-30": {
+     "iv": "zQtS+EmlawJyrChK",
+     "ct": "c9gzdjC3KRrbotpswz+gwSK3n3nqtYuMxNcIBlzARVB9BiGGAw76wGDNbMIcpC5y"
+    },
+    "2026-11-29": {
+     "iv": "J3en80fYKOiEY8un",
+     "ct": "SqLUp658tEEZ3zFQ+MetEmhvbMcREL76G57zu3a2CLTXjqfuhxHrT7W7Uaa3Orxx"
+    },
+    "2026-11-28": {
+     "iv": "9u7rzdgT1cUrT7kQ",
+     "ct": "OyzAZVdq/qgqvEJhc3xEoO+pTQIWM2trSqhQcpAucbnRg51wFYaKS3aO/xAQMxjv"
+    },
+    "2026-11-27": {
+     "iv": "o/nKoOS7ZWpJBLlo",
+     "ct": "vyhUn/r/PByh4tj3ARMOoKL471yqBlPol93RXCQOS0h/dBMB8zNz9c1DrkcwseM9"
+    },
+    "2026-11-26": {
+     "iv": "5Z41ejAvU0OO54pR",
+     "ct": "pN53UKrJ3INGiQomo7iOQRdU27eO08QfETMct1udkca7uIfNN9yMy72B4GnG+T9j"
+    },
+    "2026-11-25": {
+     "iv": "3kMkmD27vWmHeH/D",
+     "ct": "uXF0UaZNUTzry87kggDc1AIZufuzZM9JowB9JUPEBIhxsxDG1LbidkrigGAmB+bR"
+    },
+    "2026-11-24": {
+     "iv": "FP9MEholhpQbFDrG",
+     "ct": "Ji8OcDC3jq8LHr9x7kcN6pR8kHM2PPpJClcJIB8UKaK/DSpUhHvEh2spqq06Yd/3"
+    },
+    "2026-11-23": {
+     "iv": "PS7MxvuLzsr4hfQB",
+     "ct": "0/wPRd9mAULUIyDpJ6ixvUQR7dSNBgsRzOymwUor4yWzUyrds2sKrUKAetbFpXTE"
+    },
+    "2026-11-22": {
+     "iv": "vUkqRHfXP9isr8T8",
+     "ct": "GZSNjnPs8dkmuB5S6GqFSkia46dPtXcDckWKNf4QuI1LWKQGCXaka5RqAOBz5nxB"
+    }
+   }
+  },
+  "2026-12-23": {
+   "salt": "SCDZLJPv4kLQb0RBJFse+g==",
+   "iv": "LMbKdCZ+b5RNdw57",
+   "ct": "ml+wVa+Le8j2ZBcQrTJB3axZVC0MWLYBIi7/JGbfYR8rkEu/u0X6waSVsZjokBa4",
+   "atras": {
+    "2026-12-22": {
+     "iv": "6PBbdb2IZ6ynHyQR",
+     "ct": "HSbXxEzc+e+cS0CDipICBgqTT6jTBW2cevQN/IEJKqJXDsgqcyo6XZA++stfe/9e"
+    },
+    "2026-12-21": {
+     "iv": "goo4YXocRfMnGaEa",
+     "ct": "8/TvpmBCaxNIaFD7vQEQ5yKBPsicChDY4IJ3zk1XncjzwHMbbimQXyUQFwkBav7K"
+    },
+    "2026-12-20": {
+     "iv": "mR6CupxPHUhMUZgn",
+     "ct": "bcW8pbTIiXueCYj2fB6qq0Hdl3QI99rYdqSPeB7BZO+VkQaWwhrS5ZYl0L1dZLM3"
+    },
+    "2026-12-19": {
+     "iv": "4aaP/2D4aza76vF/",
+     "ct": "JWhOIMLm3K0h5umVjiaOvo6RS4OyZq8Yp/+TN5Orz7hHf58ltwGlAF7FVD9WbH8E"
+    },
+    "2026-12-18": {
+     "iv": "fIdDzoKwJaSzXc0V",
+     "ct": "Q/dG/LWoDr3eaPlZlE8YqILbZd9EdX9Y4iRNYmiWA67hgI5fHnz0YrS9YdDngayA"
+    },
+    "2026-12-17": {
+     "iv": "KGG9fCideuHUx8DB",
+     "ct": "cBIuGy+0tyBaHluxi+2g4sd8B4xyw4eAY5iy89TOQGSySb97fSoY0qXJdVOpmmQb"
+    },
+    "2026-12-16": {
+     "iv": "9mwr90xjaGYErSqv",
+     "ct": "0086zSVGbwfrsFERnIIloi0ot5OxLVeUir/GbQNlIdMtkyiz3dcqF4vcKXHKrhch"
+    },
+    "2026-12-15": {
+     "iv": "sYUeoROJHMjFU/qf",
+     "ct": "GwckVj2ThmQyymuQrY4qdPzUpiM3siodfed7bcxvb+Ebzk3Cqqt1Ku7u1imLaGVR"
+    },
+    "2026-12-14": {
+     "iv": "7SD5SAahptXv2+rv",
+     "ct": "f8NvkkO8Rr/GgTENVYgs/A2Ox7AwLoxg/HkCBRxOvCiEllVUUPjr0rHSt+8Pj/4h"
+    },
+    "2026-12-13": {
+     "iv": "nMw1o3hfR2Z0tZPU",
+     "ct": "nTc5zbeV7yBJZQjX4wdx8UoDKVOICIF376iUv6QWZJVWyfyDiMCPbTKQVP0iMKJr"
+    },
+    "2026-12-12": {
+     "iv": "QfDyc+WZX7X8JaZY",
+     "ct": "5jG/YebSQGKKugtTIDbLgZhEcNpHLX5O4ZU/ihXSOPbxtZOIkhtIqZ947NGz/Za+"
+    },
+    "2026-12-11": {
+     "iv": "dURox6G/YPHtkwjK",
+     "ct": "bkYmolvJwAYQYJ7fvxHBHvWHCvrB5PBy1ikdnWs6fY611MS37waCaFBTtutmsq4D"
+    },
+    "2026-12-10": {
+     "iv": "HjilJaVgkJhUxKIx",
+     "ct": "GxSDqwmiX5FfjlU7pvcNsIJDILilFiFu9jR/gn5CMbp4KBY0vml30zv4niOlf09N"
+    },
+    "2026-12-09": {
+     "iv": "robLxDFF9tKbZEX7",
+     "ct": "ML6jEE69+nrRoVA2WcZSnEZSG7a+vLgSt6s37ZjMcQ6UCv5zJGpOBOsn/v4FuH5T"
+    },
+    "2026-12-08": {
+     "iv": "IQoYxYUuXXDGd9O2",
+     "ct": "x1FFMhcw65qlzW97mwOEBDUQfKmlBkKLFGkXGJBIRU7DstIvO6cs/ERVsh3LkOG8"
+    },
+    "2026-12-07": {
+     "iv": "JWQx9edUphaDou9I",
+     "ct": "dZ5U+Fl9cUW0jCtL+kw/QSo2t47W7aQ6dVQEL3NGRnUTJGZW3PkWPMyqWX6Tri/k"
+    },
+    "2026-12-06": {
+     "iv": "uirJbxHStU7qQG7Y",
+     "ct": "2Xke4ksWjSJvpqzGQKNBDtHfQuCsJgUrRvZOPcmJXvdnd6mFyktxZxNZ5TiZOCwo"
+    },
+    "2026-12-05": {
+     "iv": "21AHWATMPcPHv1NE",
+     "ct": "pT4QnWR3HKhmHGHi9lVMh6TZfKVBl9JTk1BQkSOUMHVRC77XzUg/cp4wj2tTQ4pp"
+    },
+    "2026-12-04": {
+     "iv": "CeeRkYhqcTpRpxyN",
+     "ct": "gakAYA6BAUqSQwlAbwCbLIhhPZUi01kiJgUviX11tFdU8JOKqwlHwInokn+mFRi9"
+    },
+    "2026-12-03": {
+     "iv": "sSBlgbYWcVWUiE4H",
+     "ct": "V+XqWgWHAkQvXx4qGhc7nsvKb1xdrTmiZI9pXazOTILQ1gupvGEqbLjBtBf/J/vA"
+    },
+    "2026-12-02": {
+     "iv": "ZpCsEAwt6i48bHqE",
+     "ct": "xNyv5076mE7pMBnxfsHYPfr9XotDaMwWqL0BPFAYZGcI4jB1mQxjPW3OrVzklqar"
+    },
+    "2026-12-01": {
+     "iv": "G2hfXViRQ0MAjbHQ",
+     "ct": "FFJbVp+gP2dipCGFfazxz2BDlU/DwYvXetOww4o5XCzAGfReexCAEm3vJIahA8yL"
+    },
+    "2026-11-30": {
+     "iv": "1avVUyJf3M0abJfV",
+     "ct": "MqVljcHK3CgRk8J4MKbcvnAVD14Eo0NnzCsALl7ZKHu9zWEDUat4GuQwYGoBQcL2"
+    },
+    "2026-11-29": {
+     "iv": "uPNcosV0UcIqeitr",
+     "ct": "vfJ66HlNhf5jpAOmn5vn5TuSE4EZobnPeur8iWLtdM00ZF/1h/4BLhS9TaybINTv"
+    },
+    "2026-11-28": {
+     "iv": "LS1eDa59aoFjQFKZ",
+     "ct": "s/qfQV57FIQK1smwthTXnL/nLh8GFV3Ahzw/V5fKKB+JIG32/7dgD75sgYHwrFql"
+    },
+    "2026-11-27": {
+     "iv": "5CPBn7yIsrWPI/1q",
+     "ct": "m7vRbk1Wz/lABVa6oOfTTPNC3jtTkLa2tWxvABBj70wtO6JoKOxuouvu43+Sw4Ej"
+    },
+    "2026-11-26": {
+     "iv": "C4Js+9xQMMSw2Bn5",
+     "ct": "iWtdsmNzb5ozVpSRUKv/Z0UB5He7i1b1yIqbYHZ3cbEBV/MBMzcxzKnN4R+I9x8g"
+    },
+    "2026-11-25": {
+     "iv": "+73WrWnsdP/1x2MH",
+     "ct": "nPNg3vuyTEs5Dg52ObdLFgg3Hu1ua2A5S3QHq3Bz0hFlPW1Z12KxCiia8VwU7dR1"
+    },
+    "2026-11-24": {
+     "iv": "PkIMMgNb+jI0m/g+",
+     "ct": "a7BbaxLc+ocuJ/jBfo/BDf7xLDVqgargEak2rnyw573J8Nk/96KEBm3HKnp/brdN"
+    },
+    "2026-11-23": {
+     "iv": "kAuIA0SKgq2D/0JK",
+     "ct": "jTMBYe3Nkkg4ECK4trp7RmH3nBsNan1pGkTbtoxjly2a0ufsyUQgvDxgBbzcSq9Z"
     }
    }
   }
